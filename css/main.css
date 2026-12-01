@@ -336,3 +336,10 @@ footer {
         flex-direction: column;
     }
 }
+/* Research pages */
+.paper-meta {
+    color: #555;
+    font-size: 0.9em;
+    border-left: 3px solid #5672dd;
+    padding-left: 0.8em;
+}

@@ -1,0 +1,45 @@
+---
+layout: page
+title: "Viscous Thread Printing (VTP) for Production of Soft Robotic Fingers"
+permalink: /research/vtp/
+description: Printing variable-stiffness TPU foams on a standard desktop 3D printer to make soft robotic fingers and hands. Miske, Emery, Lipton, IEEE RoboSoft 2025.
+---
+
+<p class="paper-meta">
+<strong>J. Miske</strong>, B. Emery, J. Lipton · IEEE 8th International Conference on Soft Robotics (RoboSoft) · April 2025<br>
+Transformative Robotics Lab, Northeastern University ·
+<a href="https://doi.org/10.1109/RoboSoft63089.2025.11020838">IEEE Xplore (DOI)</a>
+</p>
+
+## The problem
+
+Soft robots use a lot of foam in their bodies and grippers, but usually off-the-shelf foam: one stiffness throughout,
+or a few layers glued together. Getting a gripper with the right softness in the right places means cutting,
+laminating and assembling by hand.
+
+## The approach
+
+**Viscous Thread Printing (VTP)** uses an ordinary material-extrusion (FDM) 3D printer in an unusual way. Instead of
+laying down neat lines, it lets a viscous thread of thermoplastic polyurethane (TPU) coil and fold onto itself, a bit
+like honey poured from a spoon, to build up a printed foam. Changing
+the print settings changes how dense that foam is, so stiffness can vary from place to place within a single part.
+
+## What we showed
+
+- Soft robotic fingers and hands printed in one step, at low cost, with stiffness tuned along their length.
+- Force versus angular-displacement measurements for fingers of different stiffness.
+- Results checked against a finite element (FEA) model.
+- Proposed uses in compliant, task-specific grippers and in accessible, collaborative soft robotics.
+
+## My role
+
+First author, working with Brett Emery and my advisor Jeffrey Lipton.
+
+## Where it went next
+
+Printed foams are a core part of my PhD work in the Transformative Robotics Lab. They led to "Northo," a printed
+foam insole project funded by a Northeastern Spark Fund award, and I'm now CTO of **InLoop Foam, Inc.**, co-founded
+with VTP co-author Brett Emery. This work was
+[featured by Northeastern's College of Engineering](https://coe.northeastern.edu/news/creating-change-through-innovation/).
+
+[← All research](/research/)
