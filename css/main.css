@@ -343,3 +343,8 @@ footer {
     border-left: 3px solid #5672dd;
     padding-left: 0.8em;
 }
+/* Let wide display equations scroll instead of widening the page */
+.MathJax_Display {
+    overflow-x: auto;
+    overflow-y: hidden;
+}

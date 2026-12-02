@@ -21,7 +21,7 @@ cells, so parts of a surface can move independently.
   <br>**J. Miske**, A. Maya, A. Inkiad, J. I. Lipton · arXiv:2512.00072, 2025
   <br>Servo-driven auxetic lattices that conform to airfoil shapes and roll objects across a surface.
 - **[Reconfigurable Lattice of Auxetic Backlash Structures for Shape-Changing Surfaces](/research/rlabs/)**
-  <br>**J. N. Miske**, A. G. Stevens, J. I. Lipton · 2024 conference proceedings (UT Austin)
+  <br>**J. N. Miske**, A. G. Stevens, J. I. Lipton · Solid Freeform Fabrication Symposium (SFF), 2024
   <br>Printed lattices with slack joints that can be locked into many shapes. Northeastern and Oak Ridge National Lab.
 - **[Modular Volumetric Actuators Using Motorized Auxetics](/research/auxetic-actuators/)**
   <br>J. Lipton, L. Chin, **J. Miske**, D. Rus · IEEE/RSJ IROS, 2019

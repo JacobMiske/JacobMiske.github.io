@@ -69,7 +69,7 @@ Student intern in an engineering and construction office for municipal projects.
 ## Education
 
 ### Northeastern University
-*PhD, Mechanical Engineering · Sep 2023 – expected May 2029*<br>
+*PhD, Mechanical Engineering · Sep 2023 – expected Spring 2028*<br>
 *MS, Mechanical Engineering · Sep 2023 – May 2025*
 
 Research assistant in the Transformative Robotics Lab.

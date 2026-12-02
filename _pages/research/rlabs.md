@@ -6,7 +6,7 @@ description: A printed lattice of auxetic cells with backlash that can be locked
 ---
 
 <p class="paper-meta">
-<strong>J. N. Miske</strong>, A. G. Stevens, J. I. Lipton · 2024 conference proceedings (hosted by the University of Texas at Austin)<br>
+<strong>J. N. Miske</strong>, A. G. Stevens, J. I. Lipton · Solid Freeform Fabrication Symposium (SFF) · 2024<br>
 Northeastern University and Oak Ridge National Laboratory ·
 <a href="https://utw10945.utweb.utexas.edu/sites/default/files/2024/30%20Reconfigurable%20Lattice%20of%20Auxetic%20Backlash%20Stru.pdf">full paper (PDF)</a>
 </p>

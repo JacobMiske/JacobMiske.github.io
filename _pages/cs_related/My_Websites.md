@@ -2,19 +2,20 @@
 layout: page
 title: My Websites
 permalink: /mywebsites/
+description: The websites and domains I run, and the hosting and services behind each.
 ---
 
 My sites are those which I own the domain on the DNS.
 
 #### jacobmiske.github.io
-This site. A Jekyll/Ruby based blog and CMS.
+This site. A Jekyll/Ruby based blog and CMS. How it is built is written up in [Jekyll notes](/jekyll_notes/).
 
 Hosted: Github Pages
 
 Services: Jekyll, Ruby
 
 #### jacobmiske.com
-My personnel blog and easy-to-use corner of the web. I use Blogger because it is easy and reliable.
+My personal blog and easy-to-use corner of the web. I use Blogger because it is easy and reliable.
 I don't want to worry about handling the services involved in this site. I am only interested in the content.
 
 Hosted: Google Domains
@@ -41,3 +42,5 @@ Service(s): Amplify (AWS App Client), Lambda Functions, React (JS Framework)
 I contributed some sections of info for this site produced in 2016.
 
 <a href="http://mission2020.mit.edu/"> The site </a>
+
+[← Code](/cs/)

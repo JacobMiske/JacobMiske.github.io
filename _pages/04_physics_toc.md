@@ -1,72 +1,41 @@
 ---
 layout: page
-title: Physics Table of Contents
+title: Physics
 permalink: /physics_toc/
+description: A structured set of physics reference notes, from statics through reactor kinetics, written from an engineering point of view.
 mathjax: true
 ---
 
-Physics is quite broad in the wide arrangement of subjects. 
-This table of contents breaks down some of the pages.
+These are my physics reference notes, organized the way an engineer tends to need them: the governing equations with
+variables and SI units spelled out, a note on intuition and common mistakes, and a few worked examples with numbers.
+They lean toward mechanics, energy and nuclear engineering.
 
-### Sections
-1 Mechanical
+### 1. Mechanics
 
-1.1. Statics
+- 1.1 [Statics](/physics_statics/): equilibrium, free body diagrams, supports, friction, beam reactions
+- 1.2 [Dynamics](/physics_dynamics/): kinematics, Newton's laws, energy and momentum, circular motion, rigid-body rotation
 
-1.2. Dynamics
+### 2. Electricity and Magnetism
 
-2 Electrical
+- 2.1 [Electromagnetism Basics](/physics_em/): Coulomb, Gauss, Ampère and Faraday laws, Lorentz force, Maxwell's equations
+- 2.2 [DC and AC Circuits](/physics_circuits/): Kirchhoff's laws, RC transients, phasors and impedance, AC and three-phase power
+- 2.3 [AC Phases](/electricalphase/): how generators make single- and three-phase power
 
-2.1 E&M
+### 3. Energy and Thermodynamics
 
-2.2. Circuits
+- 3.1 [Thermodynamics Fundamentals](/physics_thermo/): the four laws, ideal gases, entropy, Carnot limit, heat transfer
+- 3.2 [Physics of Energy notes](/energyphysics/): reading notes on mechanical, electromagnetic, thermal, solar and wind energy
 
-2.3. Electricity
+### 4. Nuclear
 
-3 Energy
+- 4.1 [Nuclear Fission, Fusion and Reactivity](/physics_nuclear/): binding energy, fission and fusion, the multiplication factor, reactivity units, delayed neutrons, reactor kinetics, xenon poisoning
+- 4.2 [8.21 Lecture 19: Nuclear Overview](/821L19/): lecture notes on fission, fusion and the uranium resource
 
-3.1 Fundamental Laws
+### 5. Electromagnetic Spectrum and Spectroscopy
 
-3.2 
+- 5.1 [Electromagnetic Spectrum](/physics_em_spectrum/): photon energy, spectral bands, blackbody radiation, UV-Vis, ionizing radiation, Cherenkov light
+- 5.2 [Beer-Lambert Law](/beerlambert/): absorbance and concentration in UV-Vis spectrophotometry
 
-4 Nuclear 
+### Reference
 
-4.1 Fission
-
-4.2 Fusion 
-
-4.3 Reactivity
-
-5 E&M Spectrum
-
-5.1 UV VI Spectrum
-
-#### Beer-Lambert Law
-<a href="/beerlambert/">Page for info</a>
-
-#### Electrical AC Phase
-<a href="/electricalphase/">Page for info</a>
-
-### Statics
-
-### Dynamics
-
-Centrifugal
-
-$$
- F_{centrifugal} = \dfrac{mv^2}{r}
-$$
-
-### Energy Physics
-
-
-
-#### 8.21 Lecture Notes
-
-Lecture 19
-
-<a href="/821L19/">8.21 Lecture 19</a>
-
-#### Glossary
-
-<a href="/physicsglossary/"> Physics Glossary </a>
+- [Physics Glossary](/physicsglossary/): short definitions of terms used across these pages

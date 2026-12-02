@@ -2,56 +2,135 @@
 layout: page
 title: FE Resources
 permalink: /fe_toc/
+description: My study notes, worked examples and practice problems for the NCEES Fundamentals of Engineering (FE) Mechanical exam.
 ---
 
-The fundamentals of engineering (FE) exam is held by the
-National Council of Examiners for Engineering and Surveying to evaluate engineers and provide certification.
+The Fundamentals of Engineering (FE) exam is administered by the
+[National Council of Examiners for Engineering and Surveying (NCEES)](https://ncees.org/exams/fe-exam/).
+It is usually the first step toward a Professional Engineer (PE) license. Passing it, plus
+meeting your state board's education requirements, typically qualifies you as an Engineer in
+Training (EIT) or Engineer Intern (EI). There is a separate FE exam for each major discipline.
+These pages are my study notes for the **FE Mechanical** exam.
 
-The exam is a computer based test. It is closed book with an electronic reference. Examinees have 6 hrs to complete 110 questions. 
+Everything here is written in my own words and the practice problems are original. The
+official reference for the exam is the free NCEES FE Reference Handbook. Use it alongside
+these notes.
 
-## Resources
+## Exam format
 
-### FE Handbook Notes
+As described by NCEES at the time of writing (check [ncees.org](https://ncees.org/exams/fe-exam/)
+for current details before scheduling):
 
-<a href="/fe_handbook">FE Handbook Notes</a>
+- **Computer-based test**, offered year-round at NCEES-approved Pearson VUE test centers.
+- **110 questions** in a **6-hour appointment**. The appointment includes a short nondisclosure
+  agreement, a tutorial and an optional scheduled break, leaving about 5 hours 20 minutes of
+  actual exam time.
+- **Closed book** with an electronic copy of the NCEES FE Reference Handbook on screen. You
+  cannot bring your own copy. Download the same version from your MyNCEES account to practice.
+- Only NCEES-approved calculator models are allowed.
+- Both SI and US customary units are used.
+- Besides standard multiple choice, some questions use alternative formats such as
+  multiple-select, fill-in-the-blank numeric entry, point-and-click, or drag-and-drop.
 
-### FE Equation Booklet
+## FE Mechanical knowledge areas
 
-<a href="/fe_equations_ref_hvac/">Refridgeration and HVAC</a>
+These are the 14 knowledge areas in the NCEES FE Mechanical exam specification effective with
+the July 2020 exams, with the approximate number of questions in each. NCEES periodically
+revises specifications, so confirm against the current version on ncees.org.
 
-### FE Review Manual
+| # | Knowledge area | Questions | My notes |
+|---|---|---|---|
+| 1 | Mathematics | 6–9 | [Math and Stats](/fe_math_stats/) |
+| 2 | Probability and Statistics | 4–6 | [Math and Stats](/fe_math_stats/) |
+| 3 | Ethics and Professional Practice | 4–6 | (see below) |
+| 4 | Engineering Economics | 4–6 | [Engineering Economics](/fe_econ/) |
+| 5 | Electricity and Magnetism | 5–8 | (not yet written) |
+| 6 | Statics | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/) |
+| 7 | Dynamics, Kinematics, and Vibrations | 10–15 | [Dynamics and Vibrations](/fe_dynamics_vibrations/) |
+| 8 | Mechanics of Materials | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/), [Thermal Stress and Pressure Vessels](/fe_ch19_review/) |
+| 9 | Material Properties and Processing | 7–11 | (not yet written) |
+| 10 | Fluid Mechanics | 10–15 | [Fluid Mechanics](/fe_fluids/) |
+| 11 | Thermodynamics | 10–15 | [Thermodynamics](/fe_thermo/), [Refrigeration and HVAC](/fe_equations_ref_hvac/) |
+| 12 | Heat Transfer | 7–11 | [Heat Transfer](/fe_heat_transfer/) |
+| 13 | Measurements, Instrumentation, and Controls | 5–8 | [Practice Questions](/mechanical_fe_questions/) (Q11–12) |
+| 14 | Mechanical Design and Analysis | 10–15 | [Handbook Notes](/fe_handbook/), [Practice Questions](/mechanical_fe_questions/) |
 
-<a href="/fe_ch19_review/">Chapter 19</a>
+A quick summary of what each area covers:
 
-### FE Questions and Answers
+- **Mathematics:** analytic geometry, calculus, ordinary differential equations, linear algebra,
+  and numerical methods.
+- **Probability and statistics:** distributions, central tendency and dispersion, expected value,
+  confidence intervals, regression and curve fitting.
+- **Ethics and professional practice:** codes of ethics, licensure, intellectual property,
+  public health and safety, and societal and environmental considerations.
+- **Engineering economics:** time value of money, cost types, depreciation, and comparison of
+  alternatives.
+- **Electricity and magnetism:** basic electrical quantities, DC and AC circuits, and motors.
+- **Statics:** resultants, equilibrium, trusses and frames, centroids, moments of inertia, and
+  static friction.
+- **Dynamics:** kinematics, kinetics (Newton's laws, work–energy, impulse–momentum), and free and
+  forced vibration.
+- **Mechanics of materials:** shear and moment diagrams, stress transformation, axial, bending,
+  torsional and combined loading, deformation, buckling, and statically indeterminate members.
+- **Material properties and processing:** stress–strain behavior, ferrous and nonferrous metals,
+  engineered materials, manufacturing processes, phase diagrams and heat treatment, materials
+  selection, corrosion and failure mechanisms.
+- **Fluid mechanics:** fluid properties and statics, energy and momentum, internal and external
+  flow, compressible flow, and pump and fan performance and scaling.
+- **Thermodynamics:** properties, the first and second laws, components, power and refrigeration
+  cycles, gas mixtures, psychrometrics and HVAC, and combustion.
+- **Heat transfer:** conduction, convection, radiation, transient processes and heat exchangers.
+- **Measurements, instrumentation, and controls:** sensors, feedback control and block diagrams,
+  dynamic response, and measurement uncertainty.
+- **Mechanical design and analysis:** stress analysis and failure theories, springs, pressure
+  vessels, bearings, power screws and power transmission, joining, fits and tolerances,
+  reliability, and engineering drawings and GD&T.
 
-<a href="/general_fe_questions/">General FE Questions</a>
+## Study plan
 
-<a href="/mechanical_fe_questions/">Mechanical FE Questions</a>
+The plan I am following, roughly 8 to 12 weeks at a few hours a week:
 
-### FE Examples and Solutions
+1. **Week 1: get the handbook.** Download the FE Reference Handbook, skim every section, and
+   practice searching it. Every equation on these pages should be found there, not memorized.
+2. **Weeks 2–3: heavy-weight engineering sciences.** Statics, mechanics of materials and
+   dynamics, which together are about a third of the exam.
+3. **Weeks 4–6: thermal-fluids.** Thermodynamics, fluid mechanics and heat transfer, another
+   third. Spend time on steam tables, the Moody diagram and the psychrometric chart.
+4. **Week 7: mechanical design, materials, and measurements and controls.**
+5. **Week 8: the quick-points areas.** Math, statistics, economics, ethics and electricity.
+   These questions are usually short, so they bank time on exam day.
+6. **Final weeks: timed practice.** Work full-length timed practice exams (NCEES sells an
+   official one) and aim for roughly 3 minutes per question. Review every miss by finding the
+   handbook page that would have solved it.
 
-<a href="/general_fe_examples/">General FE Examples</a>
+Exam-day habits: flag and skip anything taking more than about 4 minutes, use the full time,
+and never leave a question blank, since there is no penalty for guessing.
 
+## Topic notes
 
-There are 14 sections to the exam.
+- [Statics and Mechanics of Materials](/fe_statics_mechmat/)
+- [Dynamics, Kinematics and Vibrations](/fe_dynamics_vibrations/)
+- [Thermodynamics](/fe_thermo/)
+- [Refrigeration and HVAC](/fe_equations_ref_hvac/)
+- [Fluid Mechanics](/fe_fluids/)
+- [Heat Transfer](/fe_heat_transfer/)
+- [Thermal Stress, Pressure Vessels and Torsion](/fe_ch19_review/)
+- [Engineering Economics](/fe_econ/)
+- [Mathematics and Statistics](/fe_math_stats/)
+- [FE Handbook Notes](/fe_handbook/): a map of the reference handbook plus mechanical design equations
 
-The mathematics section goes over analyic geometry, calculus, ordinary diff. equs., linear algebra, numerical methods, algorithm and logic.
+## Practice
 
-The probability and statistics section goes over probability distributions, measures of central tendency, expected value, regression, curve fitting, and goodness of fit.
+- [FE Mechanical Practice Questions](/mechanical_fe_questions/): 13 original problems with worked solutions
+- [General FE Questions](/general_fe_questions/): units and algebra warm-ups, with a self-check box
+- [General FE Examples](/general_fe_examples/): unit-conversion worked examples
+- [Practice question index](/fe_questions/)
 
-The ethics and professional practice section goes over codes of ethics, public health, intellectual property, and societal considerations.
+## Ethics
 
-The engineering economics section goes over the time value of money, cost types, breakdowns, and economic analyses.
-
-The electricity and magnetism section goes over electrical fundamentals, DC circuit analysis, AC circuit analysis, and motors.
-
-The statics section goes over resultant forces, concurrent forces, equilibrium, frames/trusses, centroids, moments, static friction.
-
-The dynamics section goes over kinematics, kinetic friction, second law, work-energy, impulse, momentum, and free/forced vibrations.
-
-The mechanics of materials section goes over shear and moment diagrams, stress transformations, axial loads, bending loads, torsional loads, shear loads, temperature changes, combined loading, deformations, buckling, indeterminate systems.
-
-The material properties section goes over property diagrams, stress-strain diagrams, ferrous metals, non-ferrous metals, engineered materials, phase diagrams, material selection, corrision, and failure mechanisms.
-
-The fluid mechanics section goes over fluid
+There is no separate page for ethics. These questions test judgment more than calculation.
+The NCEES Model Law and Model Rules (summarized in the handbook) are the basis. The recurring
+themes: the safety, health and welfare of the public come first; practice only in your areas
+of competence; avoid or disclose conflicts of interest; do not accept gifts or kickbacks to
+influence work; keep client information confidential unless public safety requires otherwise;
+and sign and seal only work you have prepared or directly supervised.

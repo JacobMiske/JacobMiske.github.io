@@ -2,10 +2,14 @@
 layout: page
 title: Code Complete
 permalink: /codecomplete/
+description: Chapter notes on Steve McConnell's Code Complete (2nd edition), a reference on the craft of software construction.
 ---
 
-If you haven't had much formal training, you are in good companies, about 50,000 new developers
-event the professional world each year (BLS 2004), but only 35,000 degrees are awarded
+Reading notes on *Code Complete* (2nd edition) by Steve McConnell.
+
+
+If you haven't had much formal training, you are in good company: about 50,000 new developers
+enter the professional world each year (BLS 2004), but only 35,000 degrees are awarded
 each year.
 
 ### Key Benefits
@@ -97,3 +101,5 @@ quality at the beginning, middle, and end of the project.
 
 The goal is risk reduction: a good project planner clears major risks out of the way as early as possible so that the 
 bulk of the project can proceed as smoothly as possible.
+
+[← Code](/cs/)

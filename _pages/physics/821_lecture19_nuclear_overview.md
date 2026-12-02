@@ -2,43 +2,59 @@
 layout: page
 title: 8.21 Lecture 19 Nuclear Overview
 permalink: /821L19/
+description: Lecture notes from MIT 8.21 (Physics of Energy) on fission, fusion, the uranium resource and basic nuclear properties.
+mathjax: true
 ---
 
-### Outline of Nuclear Lecture
+### Outline of the nuclear lecture
 
-- Fission and Fusion
-- Uranium resource for fission power. 
-- Introduction to nuclear structure, binding energy, decay
+- Fission and fusion
+- The uranium resource for fission power
+- Introduction to nuclear structure, binding energy and decay
+
+The physics behind these notes, including worked binding-energy and reactor-kinetics examples, is on the
+[Nuclear Fission, Fusion and Reactivity](/physics_nuclear/) page.
 
 #### Fission
-High energy density, non-carbon energy source.
 
-Fission of heavy nuclei into more tightly bound nuclei. U-235 is at 0.72% abundance. Rest is U-138.
-Uranium can sustain a fission reaction at about 3-4% and add a moderator (water). 
+A high energy density, carbon-free energy source. Heavy nuclei split into medium-mass nuclei that are more tightly bound
+per nucleon, and the difference in binding energy is released (about 200 MeV per fission).
 
-Fission is a natural process. It is easy to start but hard to control. 
+Natural uranium is 0.72% U-235; nearly all the rest is U-238. Light-water reactors need fuel enriched to roughly 3–5%
+U-235 to sustain a chain reaction, using ordinary water as both moderator and coolant. Reactors moderated by heavy water
+or graphite absorb fewer neutrons in the moderator and can run on natural uranium.
 
-It takes about 200 tons of natural uranium to get 26 tons of enriched uranium that goes into a GWe
-power reactor. 
+Fission also occurs naturally: the Oklo deposits in Gabon hosted natural chain reactions about 1.7 billion years ago,
+when the U-235 fraction was much higher. A chain reaction is easy to start but has to be engineered to be controllable;
+delayed neutrons are what make that possible.
+
+It takes on the order of 200 tonnes of natural uranium to produce the roughly 20–30 tonnes of enriched fuel loaded each
+year into a 1 GWe power reactor.
 
 #### Fusion
-Fusion of light nuclei to more tightly bound medium mass nuclei.
 
-Very common in the universe but only occurred briefly in special systems on Earth.
+Light nuclei fuse into more tightly bound, medium-mass nuclei. Fusion powers the stars and is very common in the
+universe, but on Earth it has only occurred briefly in special systems (weapons and experiments). Terrestrial fusion
+experiments use deuterium and tritium because the D-T reaction has the highest rate at achievable temperatures.
 
-Fusion experiments on Earth use deuterium and tritium. 
+#### Scope of the uranium resource
 
+Uranium is not a rare element. Its average crustal abundance is about 2.7 ppm, greater than molybdenum and much greater
+than iodine.
 
-#### Scope of the Uranium Resource
-Uranium is not a rare element. Crustral abundance of U is about 2.7 ppm. greater than Mo and much greater than Iodine.
+Ore quality varies enormously. The richest deposits, in the Athabasca Basin of Saskatchewan, Canada, have grades above
+15% uranium by weight. More typically, deposits are economical to mine at about 0.1% by weight, roughly 400 times the
+crustal abundance.
 
-Forms relative to high quality ores. Large deposit of 16.5% by weight is mined in Saskatchewa, Canada. Typically,
-economical deposits are mined at 0.1% by weight (400 times the crustral abundance).
+##### Red Book numbers for uranium
 
-##### Redbook Numbers for Uranium
-Converting the reasonably assured resources (RAR), there are tens of thousands of years of Uranium to use.
+The OECD/IAEA "Red Book" tabulates uranium resources by cost category. Identified resources cover about a century of
+current consumption in once-through light-water reactors; counting undiscovered resources, breeding fertile U-238 into
+fissile plutonium, and recovering uranium from seawater would extend the supply to thousands of years or more.
 
-#### Nuclear Properties
-Roughly spherical, small 1e-12 cm in radius for nuclei. Roughly 1/10,000 size of an atom.
+#### Nuclear properties
 
+Nuclei are roughly spherical with radius $$R \approx 1.2\ \text{fm} \times A^{1/3}$$, so of order
+$$10^{-12}$$ cm for heavy nuclei. That is about 1/10,000 to 1/100,000 the size of the atom.
 
+[← Physics contents](/physics_toc/)
