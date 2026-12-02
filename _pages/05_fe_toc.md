@@ -44,7 +44,7 @@ revises specifications, so confirm against the current version on ncees.org.
 | 2 | Probability and Statistics | 4–6 | [Math and Stats](/fe_math_stats/) |
 | 3 | Ethics and Professional Practice | 4–6 | (see below) |
 | 4 | Engineering Economics | 4–6 | [Engineering Economics](/fe_econ/) |
-| 5 | Electricity and Magnetism | 5–8 | (not yet written) |
+| 5 | Electricity and Magnetism | 5–8 | [Electricity and Magnetism](/fe_electricity/) |
 | 6 | Statics | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/) |
 | 7 | Dynamics, Kinematics, and Vibrations | 10–15 | [Dynamics and Vibrations](/fe_dynamics_vibrations/) |
 | 8 | Mechanics of Materials | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/), [Thermal Stress and Pressure Vessels](/fe_ch19_review/) |
@@ -114,6 +114,7 @@ and never leave a question blank, since there is no penalty for guessing.
 - [Refrigeration and HVAC](/fe_equations_ref_hvac/)
 - [Fluid Mechanics](/fe_fluids/)
 - [Heat Transfer](/fe_heat_transfer/)
+- [Electricity and Magnetism](/fe_electricity/)
 - [Thermal Stress, Pressure Vessels and Torsion](/fe_ch19_review/)
 - [Engineering Economics](/fe_econ/)
 - [Mathematics and Statistics](/fe_math_stats/)

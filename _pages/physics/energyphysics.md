@@ -88,7 +88,7 @@ $$
 
 ### 5.2: Pressure and Work
 
-#### Example 5.1 Thermal Energy of Argon Gas
+#### Worked example: thermal energy of argon gas
 For one mole of argon (monatomic) at 300 K, $$U = \tfrac{3}{2} R T = 3.7$$ kJ. The thermal energy at 600 K is twice
 this, so heating one mole from 300 K to 600 K at constant volume takes about 3.7 kJ.
 

@@ -201,7 +201,7 @@ Xe-135 has the largest thermal absorption cross section of any common nuclide, a
 produced mostly from decay of fission-product iodine, with a small direct yield:
 
 $$
-\text{fission} \rightarrow\ ^{135}\text{Te} \xrightarrow{19\ \text{s}}\ ^{135}\text{I} \xrightarrow{6.57\ \text{h}}\ ^{135}\text{Xe} \xrightarrow{9.14\ \text{h}}\ ^{135}\text{Cs}
+\text{fission} \rightarrow\ ^{135}\text{Te} \xrightarrow{19\ \text{s}}\ ^{135}\text{I} \xrightarrow{6.58\ \text{h}}\ ^{135}\text{Xe} \xrightarrow{9.14\ \text{h}}\ ^{135}\text{Cs}
 $$
 
 and it is removed by decay or by absorbing a neutron (burnout). The balance equations are
@@ -213,7 +213,7 @@ $$
 
 - $$I, X$$: iodine and xenon number densities [1/cm³]; $$\phi$$: thermal flux [n/(cm²·s)]
 - $$\Sigma_f$$: macroscopic fission cross section [1/cm]; $$\sigma_X$$: Xe-135 microscopic absorption cross section [cm²]
-- $$\gamma_I \approx 0.064$$, $$\gamma_X \approx 0.002$$: fission yields for U-235; $$\lambda$$: decay constants [1/s]
+- $$\gamma_I \approx 0.064$$, $$\gamma_X \approx 0.003$$: fission yields for U-235 (most xenon comes through the iodine chain); $$\lambda$$: decay constants [1/s]
 
 At equilibrium,
 
@@ -343,5 +343,20 @@ plasma, shifts it slightly.)
 - [Thermodynamics Fundamentals](/physics_thermo/)
 - [Electromagnetic Spectrum](/physics_em_spectrum/): gamma rays and Cherenkov light
 - [Physics Glossary](/physicsglossary/)
+
+### Sources for the reference values
+
+- Delayed neutron groups and fractions (U-235, Pu-239, U-233), xenon and samarium data (cross sections, half-lives,
+  fission yields, the post-shutdown peak near 10 hours): U.S. DOE Fundamentals Handbook, *Nuclear Physics and Reactor
+  Theory*, Vol. 2 ([DOE-HDBK-1019/2-93, OSTI](https://www.osti.gov/biblio/10144945)), which uses Keepin's six-group data.
+- Half-lives of I-135 (6.58 h) and Xe-135 (9.14 h): NNDC/ENSDF evaluated data, as summarized on
+  [Wikipedia's Xenon-135 page](https://en.wikipedia.org/wiki/Xenon-135). The DOE handbook rounds these to 6.57 h and 9.10 h.
+- Decay heat of about 6.5% of prior power at shutdown, about 1.5% after an hour:
+  [Decay heat](https://en.wikipedia.org/wiki/Decay_heat).
+- η ≈ 2.07–2.08 for thermal U-235: measured values summarized in the Stehn–Divadeenam–Holden evaluation and ANS
+  *Nuclear Science and Engineering* measurements.
+- D-T triple product of about 3×10²¹ keV·s/m³ (minimum near 14 keV): [Lawson criterion](https://en.wikipedia.org/wiki/Lawson_criterion).
+- Equilibrium xenon worth of roughly 2.5–3% Δk/k is my own estimate from the balance equations above at a flux of
+  $$10^{14}$$ n/(cm²·s). The DOE handbook gives the related context that excess reactivity is usually under 10% Δk/k.
 
 [← Physics contents](/physics_toc/)

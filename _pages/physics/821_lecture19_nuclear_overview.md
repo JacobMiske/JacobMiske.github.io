@@ -24,12 +24,13 @@ Natural uranium is 0.72% U-235; nearly all the rest is U-238. Light-water reacto
 U-235 to sustain a chain reaction, using ordinary water as both moderator and coolant. Reactors moderated by heavy water
 or graphite absorb fewer neutrons in the moderator and can run on natural uranium.
 
-Fission also occurs naturally: the Oklo deposits in Gabon hosted natural chain reactions about 1.7 billion years ago,
+Fission also occurs naturally: the Oklo deposits in Gabon hosted natural chain reactions about 1.7–1.8 billion years ago ([Oklo](https://en.wikipedia.org/wiki/Oklo)),
 when the U-235 fraction was much higher. A chain reaction is easy to start but has to be engineered to be controllable;
 delayed neutrons are what make that possible.
 
-It takes on the order of 200 tonnes of natural uranium to produce the roughly 20–30 tonnes of enriched fuel loaded each
-year into a 1 GWe power reactor.
+A large (1,000 MWe) power reactor needs about 200 tonnes of mined uranium oxide (U₃O₈, roughly 170 t of uranium) each
+year to produce the roughly 27 tonnes of enriched fuel it loads
+([World Nuclear Association](https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/nuclear-fuel-cycle-overview)).
 
 #### Fusion
 
@@ -48,8 +49,10 @@ crustal abundance.
 
 ##### Red Book numbers for uranium
 
-The OECD/IAEA "Red Book" tabulates uranium resources by cost category. Identified resources cover about a century of
-current consumption in once-through light-water reactors; counting undiscovered resources, breeding fertile U-238 into
+The OECD/IAEA "Red Book" tabulates uranium resources by cost category. The 2024 edition reports about 7.9 million tonnes of identified
+recoverable uranium against annual reactor requirements of about 59,000 tonnes, so identified resources cover well over
+a century of current consumption in once-through light-water reactors
+([OECD NEA, *Uranium 2024*](https://oecd-nea.org/jcms/pl_103179/uranium-2024-resources-production-and-demand)); counting undiscovered resources, breeding fertile U-238 into
 fissile plutonium, and recovering uranium from seawater would extend the supply to thousands of years or more.
 
 #### Nuclear properties

@@ -2,76 +2,110 @@
 layout: page
 title: FE General Questions
 permalink: /general_fe_questions/
-description: Short multiple-choice warm-up questions on units and algebra for the FE exam, including a self-check answer box.
+description: Original short multiple-choice warm-up questions on units and algebra for the FE exam, including a self-check answer box.
 mathjax: true
 ---
 
-I have broken these down by domain. They are quick warm-ups I worked while using Lindeburg's
-FE review manual. For longer, original mechanical problems see
-[FE Mechanical Practice Questions](/mechanical_fe_questions/).
+Quick warm-up questions I wrote on units and algebra. All questions here are my own. For longer mechanical problems
+see [FE Mechanical Practice Questions](/mechanical_fe_questions/).
 
 ### Units
 
-Problem 1.1
+**Question 1.** Which of these is a unit of force?
 
-What is a metric ton?
+- A: slug
+- B: lbm
+- C: kip
+- D: kg
 
-- A: 200 kg
-- B: 1000 kg
-- C: 2000 kg
-- D: 2 kN
+<details markdown="1">
+<summary>Answer</summary>
 
-Solution: B. A metric ton (tonne) is 1000 kg.
+**C.** A kip is 1000 lbf. A slug, a pound-mass and a kilogram are all units of mass.
+</details>
 
-Problem 1.2
+**Question 2.** A storage tank holds 3.5 tonnes of water. What is that mass in kg?
 
-What is a kip?
+- A: 350 kg
+- B: 3500 kg
+- C: 7000 kg
+- D: 35 kN
 
-- A: 1000 in-lbf (torque)
-- B: 1000 lbm (mass)
-- C: 1000 lbf (force)
-- D: 1000 psi (pressure)
+<details markdown="1">
+<summary>Answer</summary>
 
-Solution: C. A kip is a unit of force equal to 1000 lbf.
+**B.** A tonne (metric ton) is 1000 kg, so 3.5 t = 3500 kg. A US short ton (2000 lbm) would be about 3175 kg, and
+D is a force, not a mass.
+</details>
 
-Problem 1.3
-
-Which SI unit is equivalent to $$\text{kg·m}^2/\text{s}^2$$?
+**Question 3.** Which SI unit is equivalent to $$\text{kg·m}^2/\text{s}^3$$?
 
 - A: joule
-- B: pascal
-- C: tesla
+- B: newton
+- C: pascal
 - D: watt
 
-Solution: A. Kinetic energy is $$\tfrac{1}{2} m v^2$$, which has units of kg·m²/s² = N·m = J.
+<details markdown="1">
+<summary>Answer</summary>
 
-### Algebra and Linear Algebra
+**D.** A joule is kg·m²/s², and dividing by one more second gives energy per time: J/s = W.
+</details>
 
-Problem 5.1
+**Question 4.** A pressure of 1 bar is closest to:
 
-Which of the following is equal to $$\log_8 50$$?
+- A: 1 psi
+- B: 14.5 psi
+- C: 100 Pa
+- D: 1 MPa
 
-- A: 0
-- B: 0.53
-- C: 0.79
-- D: 1.88
+<details markdown="1">
+<summary>Answer</summary>
 
-Solution: D. Change the base: $$\log_8 50 = \frac{\log 50}{\log 8} = \frac{1.699}{0.903} = 1.88$$.
-Since 50 > 8, the answer must be greater than 1.
+**B.** 1 bar = 100 kPa = 14.5 psi, just under one standard atmosphere (101.325 kPa, 14.7 psi).
+</details>
+
+### Algebra
+
+**Question 5.** What is $$\log_5 200$$?
+
+- A: 0.30
+- B: 2.30
+- C: 3.29
+- D: 40
+
+<details markdown="1">
+<summary>Answer</summary>
+
+**C.** Change the base: $$\log_5 200 = \frac{\ln 200}{\ln 5} = \frac{5.298}{1.609} = 3.29$$. A quick check:
+$$5^3 = 125$$ and $$5^4 = 625$$, so the answer must lie between 3 and 4.
+</details>
+
+**Question 6.** Solve $$e^{0.2t} = 5$$ for $$t$$.
+
+- A: 1.0
+- B: 3.2
+- C: 8.0
+- D: 25
+
+<details markdown="1">
+<summary>Answer</summary>
+
+**C.** Take the natural log of both sides: $$0.2t = \ln 5 = 1.609$$, so $$t = 8.05$$.
+</details>
 
 ### Try it: self-check
 
-Which of the following is equal to $$\log_8 50$$?
+What is $$\log_5 200$$?
 
-- A: 0
-- B: 0.53
-- C: 0.79
-- D: 1.88
+- A: 0.30
+- B: 2.30
+- C: 3.29
+- D: 40
 
 Type the letter of your answer and press Submit.
 
 <input id="numb" maxlength="1" size="3" aria-label="Your answer (A to D)">
-<button type="button" onclick="resultFunction('numb', 'D')">Submit</button>
+<button type="button" onclick="resultFunction('numb', 'C')">Submit</button>
 <p id="demo"></p>
 <script>
 function resultFunction(inputId, correctAns) {
