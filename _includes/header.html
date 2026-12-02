@@ -1,6 +1,6 @@
 <aside>
 	<div class="container">
-		<nav>
+		<nav aria-label="Main">
 			<ul>
 				<li><a href="/"> Homepage </a></li>
 				<li><a href="/about"> About </a></li>
@@ -14,9 +14,38 @@
 				<li><a href="/blog">Posts</a></li>
 			</ul>
 		</nav>
+		<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
 	</div>
 </aside>
 
 <header>
 	<h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
 </header>
+
+<script>
+	(function () {
+		var root = document.documentElement;
+		var btn = document.getElementById('theme-toggle');
+		var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+		function current() {
+			var t = root.getAttribute('data-theme');
+			if (t) return t;
+			return media && media.matches ? 'dark' : 'light';
+		}
+		function render() {
+			var dark = current() === 'dark';
+			btn.textContent = dark ? '☀' : '☾';
+			var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+			btn.setAttribute('aria-label', label);
+			btn.title = label;
+		}
+		btn.addEventListener('click', function () {
+			var next = current() === 'dark' ? 'light' : 'dark';
+			root.setAttribute('data-theme', next);
+			try { localStorage.setItem('theme', next); } catch (e) {}
+			render();
+		});
+		if (media && media.addEventListener) media.addEventListener('change', render);
+		render();
+	})();
+</script>
