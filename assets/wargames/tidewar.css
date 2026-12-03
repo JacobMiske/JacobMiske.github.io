@@ -1,0 +1,124 @@
+/* Tidewar game styles. Uses the site's theme tokens (css/main.css) plus map colors. */
+:root {
+    --tw-sea: #b7d3ea;
+    --tw-land: #efe6cc;
+    --tw-edge: #7d7158;
+    --tw-label: #3a3a3a;
+    --tw-label-sea: #3d6283;
+    --tw-target: #ffe27a;
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --tw-sea: #1d3247;
+        --tw-land: #4a4436;
+        --tw-edge: #15130f;
+        --tw-label: #f1ead8;
+        --tw-label-sea: #9cc0e0;
+        --tw-target: #b39020;
+    }
+}
+:root[data-theme="dark"] {
+    --tw-sea: #1d3247;
+    --tw-land: #4a4436;
+    --tw-edge: #15130f;
+    --tw-label: #f1ead8;
+    --tw-label-sea: #9cc0e0;
+    --tw-target: #b39020;
+}
+
+.tw-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: .9em 1.1em;
+    margin: 1.2em 0;
+    box-shadow: var(--shadow);
+}
+.tw-card h3 { margin-top: .2em; }
+.tw-fresh { border-color: var(--accent); }
+.tw-status-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; flex-wrap: wrap; }
+.tw-small { font-size: .85rem; color: var(--muted); }
+.tw-error { color: #c0392b; font-weight: 600; min-height: 0; margin: .4em 0; }
+.tw-error:empty { display: none; }
+.tw-winner { font-size: 1.2rem; font-weight: 700; color: var(--accent-strong); }
+.tw-ok-text { color: var(--accent); font-weight: 600; }
+
+.tw-share { display: flex; gap: .5em; align-items: center; flex-wrap: wrap; margin: .4em 0; }
+.tw-link { flex: 1 1 260px; min-width: 0; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; padding: 5px 8px; }
+.tw-hidden-copy { position: fixed; left: -9999px; }
+
+.tw-card button, .tw-share button {
+    background: var(--surface-2); color: var(--text);
+    border: 1px solid var(--border); border-radius: 5px;
+    padding: 5px 12px; cursor: pointer; font-weight: 600;
+}
+.tw-card button.tw-primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.tw-card button.tw-secondary { border-color: var(--accent); color: var(--accent); }
+.tw-card button:hover { filter: brightness(1.08); }
+article .tw-card button { padding: 6px 14px; }
+select, textarea {
+    font: inherit; font-size: .92rem;
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--border); border-radius: 4px; padding: 3px 6px;
+    max-width: 100%;
+}
+textarea { width: 100%; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; }
+
+.tw-swatch { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -1px; }
+.tw-newgame-row { display: flex; gap: .6em; align-items: center; margin: .35em 0; flex-wrap: wrap; }
+.tw-newgame-row label { min-width: 6em; font-weight: 600; }
+.tw-newgame-row input[type=text] { flex: 1 1 180px; }
+
+/* Board: map plus standings */
+.tw-board {
+    /* break out of the 880px reading column so the map is large enough to play on */
+    width: min(1100px, calc(100vw - 24px));
+    position: relative; left: 50%; transform: translateX(-50%);
+    display: grid; grid-template-columns: 1fr; gap: .6em;
+}
+.tw-map-wrap { min-width: 0; }
+.tw-map { width: 100%; height: auto; display: block; background: var(--tw-sea); border: 1px solid var(--border); border-radius: 8px; }
+.tw-prov { stroke: var(--tw-edge); stroke-width: 1; cursor: pointer; transition: fill .15s; }
+.tw-sea { fill: var(--tw-sea); stroke-opacity: .35; }
+.tw-land { fill: var(--tw-land); }
+.tw-prov:hover { filter: brightness(1.08); }
+.tw-target { fill: var(--tw-target) !important; stroke-width: 2; }
+.tw-label { font: 600 13px 'Open Sans', sans-serif; fill: var(--tw-label); text-anchor: middle; pointer-events: none; }
+.tw-label-sea { fill: var(--tw-label-sea); font-style: italic; }
+.tw-sc { fill: var(--tw-label); pointer-events: none; }
+.tw-sc.tw-home { stroke: var(--tw-land); stroke-width: 1.2; }
+.tw-unit { cursor: pointer; }
+.tw-unit circle, .tw-unit rect { stroke: #fff; stroke-width: 1.6; }
+.tw-unit text { font: 700 12px 'Open Sans', sans-serif; fill: #fff; text-anchor: middle; pointer-events: none; }
+.tw-unit.tw-mine circle, .tw-unit.tw-mine rect { stroke-width: 2.4; }
+.tw-unit.tw-selected circle, .tw-unit.tw-selected rect { stroke: var(--tw-target); stroke-width: 3.5; }
+.tw-order-move, .tw-order-support { stroke: var(--text); stroke-width: 2.6; }
+.tw-order-support { stroke-dasharray: 5 4; stroke-width: 2; }
+.tw-arrowhead { fill: var(--text); }
+
+.tw-side { display: flex; flex-wrap: wrap; gap: .3em 1.5em; align-items: center; }
+.tw-standings { display: table; font-size: .9rem; margin: 0; }
+.tw-standings td, .tw-standings th { padding: 4px 6px; }
+.tw-unplayed { opacity: .6; }
+
+.tw-orders { margin: .6em 0 1em; }
+.tw-order-row { display: flex; flex-wrap: wrap; gap: .45em; align-items: center; padding: .45em 0; border-bottom: 1px solid var(--border); }
+.tw-order-row:last-child { border-bottom: 0; }
+.tw-selected-row { background: color-mix(in srgb, var(--tw-target) 25%, transparent); }
+.tw-unit-name { font-weight: 600; min-width: 11em; }
+.tw-desc { flex-basis: 100%; }
+.tw-code-out { margin-top: .6em; }
+
+.tw-code-status { list-style: none; padding: 0; margin: .6em 0; display: flex; flex-wrap: wrap; gap: .3em 1.2em; }
+.tw-wait { color: var(--muted); }
+.tw-ok { color: var(--text); }
+.tw-fail { color: var(--muted); text-decoration: line-through; text-decoration-color: #c0392b; }
+.tw-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .4em 1.2em; }
+.tw-results h4 { margin: .5em 0 .2em; }
+.tw-results ul { margin: 0; padding-left: 1.1em; font-size: .9rem; }
+.tw-rules h3 { margin-top: 1.2em; }
+/* Phones: keep the map big enough to tap units, and let it pan sideways inside its frame */
+@media (max-width: 700px) {
+    .tw-map-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .tw-map { min-width: 760px; }
+}

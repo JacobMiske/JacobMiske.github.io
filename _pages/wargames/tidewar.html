@@ -1,0 +1,77 @@
+---
+layout: default
+title: Tidewar
+permalink: /wargames/tidewar/
+description: Tidewar, a simple play-by-code strategy game of alliances and simultaneous orders for three to five friends.
+---
+<link rel="stylesheet" href="{{ '/assets/wargames/tidewar.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+<h2>Tidewar</h2>
+<p>
+  A simple game of alliances and betrayal for three to five players, in the style of classic
+  simultaneous-orders wargames. Five powers compete for the supply centers of an original map. Every turn,
+  all players write their orders in secret, then all orders are carried out at once.
+  There's no server: the whole game lives in a link, and orders travel as short codes you paste into your group chat.
+</p>
+
+<div id="tw-app" class="tw"><noscript><p>Tidewar needs JavaScript to run.</p></noscript></div>
+
+<details class="tw-rules">
+<summary>How to play</summary>
+
+<h3>Setting up</h3>
+<ol>
+  <li>One person starts a game below, picks which powers have players, and sends the game link to everyone.</li>
+  <li>Each player opens the link and chooses their power under <strong>Enter your orders</strong>.</li>
+</ol>
+
+<h3>Each turn</h3>
+<ol>
+  <li><strong>Negotiate.</strong> Talk to the other players however you like: alliances, threats, promises. Nothing said is binding.</li>
+  <li><strong>Write orders.</strong> Give every unit an order, then press <em>Create my order code</em> and post the code to the group.</li>
+  <li><strong>Resolve.</strong> When all codes are in, anyone pastes them into <em>Resolve the turn</em> and presses the button.
+      Everyone pasting the same codes gets the same result, so anyone can check.</li>
+  <li><strong>Share the new link.</strong> The page shows the results and the link for the next turn. Send that link to everyone.</li>
+</ol>
+<p>A year has a Spring turn and a Fall turn, followed by a Winter phase whenever some power needs to build or disband.</p>
+
+<h3>Units and orders</h3>
+<ul>
+  <li><strong>Armies</strong> (circles) move between neighbouring land provinces. <strong>Fleets</strong> (squares) move through seas and along coasts.</li>
+  <li><strong>Hold:</strong> stay put. Units with no order hold.</li>
+  <li><strong>Move:</strong> go to a neighbouring province the unit can reach.</li>
+  <li><strong>Support:</strong> add strength to another unit (yours or anyone's) holding or moving into a province <em>this</em> unit could move into.
+      The supporting unit stays where it is.</li>
+</ul>
+
+<h3>Resolving conflicts</h3>
+<ul>
+  <li>Each unit has strength 1, plus 1 for each support it receives. Only one unit can be in a province.</li>
+  <li>A move succeeds only if it is stronger than the unit holding the destination and stronger than every other unit trying to move there.
+      Equal strengths bounce and everyone stays put.</li>
+  <li>A stronger attack <strong>dislodges</strong> a unit. In Tidewar, dislodged units are destroyed (there are no retreats).</li>
+  <li><strong>Support is cut</strong> if the supporting unit is attacked by another power, except by an attack from the province the support
+      is aimed at, which only cuts the support if it dislodges the supporter.</li>
+  <li>You can't dislodge your own units, and other powers' support doesn't help anyone dislodge their own units.</li>
+  <li>Two units can't swap places directly. If they try, it's a head-to-head battle and the stronger one wins.</li>
+  <li>A ring of units all moving one step around a loop all succeed together.</li>
+</ul>
+
+<h3>Supply centers and winning</h3>
+<ul>
+  <li>After each Fall turn, any unit standing on a supply center (●) captures it.</li>
+  <li>In Winter, each power's number of units is set to its number of supply centers. Extra centers let you build new units in your own
+      unoccupied home centers. If you have too many units, you disband some (unchosen disbands are picked automatically).</li>
+  <li>The first power to control <strong>13 of the 25</strong> supply centers after a Fall turn wins.</li>
+</ul>
+
+<h3>Fair play</h3>
+<p>
+  Order codes keep your orders from being read at a glance, but they are not encryption: someone determined could decode them.
+  Tidewar runs on trust, like any game among friends. Post your code, then wait for the others before resolving.
+</p>
+</details>
+
+<script src="{{ '/assets/wargames/tidewar-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/wargames/tidewar-engine.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/wargames/tidewar-ui.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
