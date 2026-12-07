@@ -3,96 +3,91 @@ layout: post
 title: "Picking a Switch: BJT, MOSFET or Relay"
 date: 2020-10-13 09:00:00 -0400
 categories: electronics
-description: A practical guide to switching a load from a microcontroller pin with a BJT, a MOSFET or a relay, with worked sizing numbers.
+description: How I choose between a BJT, a MOSFET and a relay to switch a load from a microcontroller pin, with sizing numbers.
 ---
 
-A lot of hobby and lab electronics comes down to one job: a 3.3 V or 5 V logic pin needs to turn on something
-that draws far more current than the pin can supply. That might be a motor, a solenoid valve, a heater, an LED strip
-or a pump. The three usual choices are a bipolar junction transistor (BJT), a MOSFET or an electromechanical relay.
-This post covers how I choose between them and how to size the parts around each one.
+A lot of my projects come down to the same problem. A 3.3 V or 5 V logic pin needs to turn on something big: a
+motor, a valve, a heater, a pump or a strip of LEDs. The pin can't do it alone. A Raspberry Pi pin should stay
+under about 16 mA, and a small motor wants hundreds.
 
-A microcontroller GPIO pin can typically source or sink only a few milliamps to a couple of tens of milliamps, so
-the switch always sits between the pin and the load. A Raspberry Pi pin, for example, should stay under about
-16 mA.
+So something has to sit between the pin and the load. I usually pick one of three parts: a bipolar transistor
+(BJT), a MOSFET or a relay. Here's how I choose, and how I size the parts around each one.
 
-## BJT: cheap and fine for small loads
+## BJT: cheap and good for small loads
 
-An NPN transistor on the low side (emitter to ground, load between the supply and the collector) is the classic
-small-load switch. To use it as a switch, you drive it into **saturation**, where the collector-emitter voltage
-falls to a few tenths of a volt. The datasheet's current gain $$\beta$$ (or $$h_{FE}$$) is a linear-region figure.
-For a hard switch, design with a *forced* beta of about 10 to 20:
+The classic setup is an NPN transistor on the low side. The emitter goes to ground, and the load sits between the
+supply and the collector.
+
+To use a BJT as a switch, you drive it hard into saturation. Then the drop across it falls to a few tenths of a
+volt. The gain $$\beta$$ on the datasheet is for amplifier use, not switching. For a switch, I plan on a gain of
+just 10 to 20:
 
 $$I_B \geq \frac{I_C}{\beta_\text{forced}}, \qquad R_B = \frac{V_\text{pin} - V_{BE}}{I_B}$$
 
-For a 200 mA load from a 3.3 V pin with $$\beta_\text{forced} = 20$$: $$I_B = 10$$ mA and
-$$R_B = (3.3 - 0.7)/0.010 = 260\ \Omega$$, so a standard 220 Ω resistor works. The transistor dissipates about
-$$V_{CE(sat)} \cdot I_C \approx 0.25 \times 0.2 = 50$$ mW, which a TO-92 package handles easily.
+Say the load draws 200 mA from a 3.3 V pin, and I use a gain of 20. Then $$I_B = 10$$ mA and
+$$R_B = (3.3 - 0.7)/0.010 = 260\ \Omega$$. A standard 220 Ω resistor works. The transistor burns about
+$$0.25 \times 0.2 = 50$$ mW, which a small TO-92 part handles fine.
 
-The downside is the base current, which the pin has to supply continuously. Past a few hundred milliamps of load,
-that drive current gets awkward and the saturation voltage starts to waste real power.
+The catch is that the pin has to feed that base current the whole time it's on. Past a few hundred milliamps,
+that gets hard, and the transistor starts to waste real power.
 
-## MOSFET: the default for DC loads
+## MOSFET: my default for DC loads
 
-A MOSFET is controlled by voltage, so once its gate capacitance is charged it draws essentially no steady current.
-When it's fully on, it behaves like a small resistor, $$R_{DS(on)}$$, so its conduction loss is
+A MOSFET is turned on by voltage, not current. Once its gate is charged, it draws almost nothing. When it's fully
+on, it acts like a tiny resistor, $$R_{DS(on)}$$. The power it wastes is
 
 $$P = I^2 R_{DS(on)}$$
 
-A 2 A load through a 30 mΩ MOSFET dissipates only 0.12 W. A BJT at that current would dissipate several times as
-much.
+A 2 A load through a 30 mΩ MOSFET wastes just 0.12 W. A BJT at that current would waste several times more.
 
-The common mistake is reading the gate threshold voltage, $$V_{GS(th)}$$, as the turn-on voltage. It's the voltage
-at which the device *barely* begins to conduct, often specified at only 250 µA. What matters is the gate voltage at
-which the datasheet specifies $$R_{DS(on)}$$:
+A common mistake is trusting the threshold voltage, $$V_{GS(th)}$$. That's the voltage where the part
+*barely* starts to conduct, often at just 250 µA. What you want is the gate voltage where the datasheet lists
+$$R_{DS(on)}$$.
 
-- Many classic power MOSFETs (the IRF540 is a well-known example) only specify $$R_{DS(on)}$$ at $$V_{GS} = 10$$ V.
-  From a 3.3 V pin they are only partly on and get hot.
-- A **logic-level** part specifies $$R_{DS(on)}$$ at 4.5 V or lower. For a 3.3 V microcontroller, look for one rated
-  at 2.5 V. If none fits, add a small gate-driver stage.
+Many common power MOSFETs, like the IRF540, only list it at 10 V. From a 3.3 V pin they turn on part way and get
+hot. A "logic-level" MOSFET lists $$R_{DS(on)}$$ at 4.5 V or lower. For a 3.3 V board, I look for one rated at
+2.5 V. If I can't find one, I add a small driver stage.
 
-Two resistors finish the circuit. A series gate resistor (around 100 Ω) limits the charging current spike and damps
-ringing. A pulldown from gate to source (around 100 kΩ) keeps the MOSFET off while the microcontroller is booting
-and its pins are floating.
+I add two resistors too. A small one in series with the gate (around 100 Ω) tames the current spike when the gate
+charges. A large one from gate to source (around 100 kΩ) holds the MOSFET off while the board boots and its pins
+float.
 
-## Relay: isolation and AC
+## Relay: for AC and isolation
 
-A relay is a coil that pulls mechanical contacts together. Its strengths are things a transistor can't do:
+A relay is a coil that pulls metal contacts together. It does things a transistor can't:
 
-- It gives true **galvanic isolation** between the control side and the load.
-- It switches **AC** loads, such as mains appliances, as easily as DC.
-- When it's closed, the drop across the contacts is very small, with no semiconductor junction in the path.
+- The load is fully cut off, electrically, from your logic.
+- It switches AC, like a wall outlet, as easily as DC.
+- When closed, the contacts drop almost no voltage.
 
-The costs:
+It has costs too. It takes milliseconds to switch. The contacts bounce when they close. They wear out after
+something like 100,000 switches at full load. And the coil needs more current than a pin can give: a small 5 V
+relay draws 70 to 90 mA.
 
-- It's slow, taking milliseconds to operate.
-- The contacts bounce when they close.
-- It has a finite rated life, often on the order of $$10^5$$ operations at full load.
-- The coil needs far more current than a pin can supply: a small 5 V relay draws roughly 70 to 90 mA.
+So a relay still needs a BJT or MOSFET to drive its coil. It also needs a flyback diode across the coil. When the
+driver shuts off, the coil tries to keep its current flowing ($$V = L\,di/dt$$). With nowhere to go, that current
+makes a spike of tens or hundreds of volts, and the spike kills the transistor. A diode across the coil, with the
+cathode toward the supply, gives the current a path. It slows the relay's release a little. If speed matters, put
+a Zener in series with the diode.
 
-So a relay still needs a BJT or MOSFET to drive its coil. It also needs a **flyback diode** across the coil. When
-the driver turns off, the coil's inductance tries to keep current flowing ($$V = L\,di/dt$$), and without a path for
-that current the voltage spike can reach tens or hundreds of volts and destroy the transistor. A diode across the
-coil (cathode to the supply) clamps the spike. It does slow the contact release a little. If release speed matters,
-a diode in series with a Zener lets the coil voltage swing higher and the current decay faster.
+## What I usually pick
 
-## Rules of thumb
-
-| Load | My usual pick |
+| Load | My pick |
 |---|---|
-| Under ~200 mA DC, such as LEDs, small buzzers or a relay coil | NPN BJT, or a small logic-level MOSFET |
-| DC loads from ~200 mA to tens of amps, motors, heaters, PWM dimming | Logic-level N-channel MOSFET |
-| AC mains, or anything needing isolation from the logic | Relay (or a solid-state relay) |
-| Fast switching, such as PWM above a few hundred Hz | MOSFET; never a mechanical relay |
+| Under ~200 mA DC: LEDs, buzzers, a relay coil | NPN BJT, or a small logic-level MOSFET |
+| ~200 mA to tens of amps DC: motors, heaters, PWM dimming | Logic-level N-channel MOSFET |
+| AC from the wall, or anything that needs isolation | Relay, or a solid-state relay |
+| Fast PWM, above a few hundred Hz | MOSFET, never a mechanical relay |
 
-One correction to something I once wrote: the billions of transistors in a modern processor are not BJTs. Digital
-logic is built from CMOS, complementary pairs of MOSFETs, because a MOSFET gate draws almost no static current.
-BJTs still show up where their analog behavior helps, as in amplifiers, references and some RF and power stages.
+One fix to something I wrote years ago: the billions of transistors in a modern chip are not BJTs. Digital chips
+are built from CMOS, which uses pairs of MOSFETs, because a MOSFET gate draws almost no current at rest. BJTs still
+show up in amplifiers, voltage references and some RF and power parts.
 
-## Check it in SPICE first
+## Try it in SPICE first
 
-The flyback spike is easy to see in [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html).
-This netlist drives a 100 mH, 60 Ω relay-like coil through a small MOSFET. Run it, plot `V(n1)`, then comment out
-`D1` and run it again:
+You can see the flyback spike in [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html).
+This netlist drives a 100 mH, 60 Ω coil, about what a small relay looks like, through a small MOSFET. Run it and
+plot `V(n1)`. Then comment out `D1` and run it again.
 
 ```
 * Relay coil kick, with and without a flyback diode
@@ -105,8 +100,8 @@ Vg   g   0  PULSE(0 3.3 1m 10n 10n 10m 20m)
 .end
 ```
 
-With the diode, the drain voltage settles at about one diode drop above 5 V. Without it, the drain spikes until
-the MOSFET's body breaks down, and that energy is what destroys parts in a real circuit.
+With the diode, the drain sits about one diode drop above 5 V. Without it, the drain shoots up until the MOSFET
+breaks down. In a real circuit, that's the moment you smell burnt silicon.
 
-*Adapted from a shorter note on [my personal blog](https://www.jacobmiske.com/2020/10/electrical-switches-bjts-mosfets-and.html).
+*Based on a shorter note on [my personal blog](https://www.jacobmiske.com/2020/10/electrical-switches-bjts-mosfets-and.html).
 For GPIO, PWM and sensor basics, see my [embedded notes](/embedded_basics/).*

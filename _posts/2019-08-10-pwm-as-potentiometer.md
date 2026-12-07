@@ -3,71 +3,65 @@ layout: post
 title: "Replacing a Potentiometer with PWM and an RC Filter"
 date: 2019-08-10 09:00:00 -0400
 categories: electronics embedded
-description: How we drove a utility cart's speed controller from a Raspberry Pi by turning PWM into the analog voltage its throttle potentiometer used to provide.
+description: How we drove a utility cart's speed controller from a Raspberry Pi by turning PWM into the voltage its throttle used to make.
 ---
 
-During a hack week at a summer internship, my team set out to drive a small electric utility cart from a computer.
-The first job was finding out how the throttle talked to the motor controller. It turned out to be the simplest
-possible interface: a potentiometer whose wiper voltage set the speed. A controller that reads a plain analog
-voltage can be driven by anything that produces one, so we replaced the pedal with a Raspberry Pi.
+My summer internship had a hack week, and my team wanted to drive a small electric utility cart from a computer.
+First we had to learn how the throttle talked to the motor controller. It was about as simple as it gets. The
+pedal turned a potentiometer, and the voltage on its middle pin set the speed.
 
-The Pi has no true analog output (DAC), but it does have hardware PWM. A low-pass filter turns PWM into a
-steady voltage. This post covers the design.
+If the controller just reads a voltage, anything that makes that voltage can drive it. So we swapped the pedal for
+a Raspberry Pi. The Pi has no true analog output, but it does have hardware PWM. Put PWM through a low-pass filter
+and you get a steady voltage. Here's how we set it up.
 
-## Reverse-engineering the throttle
+## Probing the throttle
 
-With the cart's drive wheels lifted off the ground, a multimeter on the throttle connector showed three wires:
+We lifted the drive wheels off the ground first. Then I put a multimeter on the throttle plug and found three
+wires: a supply, a ground, and the middle pin (the wiper). The wiper went smoothly from near 0 V up to near the
+supply as the pedal moved.
 
-- a reference supply,
-- ground,
-- the wiper, which swept smoothly from near 0 V to near the reference as the pedal moved.
+A pot is just a voltage divider. Any source that makes the same range of voltages, on the same ground, looks the
+same to the controller.
 
-A potentiometer throttle is just a voltage divider, so any source that can produce the same voltage range,
-referenced to the same ground, looks identical to the controller.
+## Turning PWM into a voltage
 
-## From PWM to a DC level
-
-A PWM signal switching between 0 and $$V_H$$ with duty cycle $$D$$ has an average value of $$D\,V_H$$. An RC
-low-pass filter keeps that average and removes most of the switching:
+A PWM signal flips between 0 and $$V_H$$. If it's high for a fraction $$D$$ of the time (the duty cycle), its
+average is $$D\,V_H$$. A resistor and a capacitor make a low-pass filter. It keeps the average and smooths out
+most of the switching. Its cutoff is
 
 $$f_c = \frac{1}{2\pi RC}$$
 
-With the PWM frequency well above $$f_c$$, the capacitor charges and discharges almost linearly during each period,
-and the remaining peak-to-peak ripple is approximately
+If the PWM runs much faster than $$f_c$$, a little ripple is left over. It's about
 
 $$V_\text{ripple} \approx \frac{V_H\,D(1-D)}{f_\text{PWM}\,RC}$$
 
-which is worst at $$D = 0.5$$, where it equals $$V_H / (4 f_\text{PWM} RC)$$.
+The ripple is worst at 50% duty, where it's $$V_H / (4 f_\text{PWM} RC)$$.
 
-For a 3.3 V Pi output at 10 kHz with $$R = 10$$ kΩ and $$C = 1$$ µF:
+We used a 3.3 V Pi output at 10 kHz, with $$R = 10$$ kΩ and $$C = 1$$ µF. That gives:
 
-- $$f_c \approx 16$$ Hz.
-- The worst-case ripple is $$3.3 / (4 \times 10^4 \times 10^{-2}) \approx 8$$ mV, well under 1% of full scale.
-- The step response settles in about $$5RC = 50$$ ms, which is far quicker than a cart can change speed.
+- a cutoff of about 16 Hz,
+- at most about 8 mV of ripple, under 1% of full scale,
+- about 50 ms ($$5RC$$) to settle after a change, which is much faster than a cart can speed up.
 
-The trade-off is always ripple against response time. A larger $$RC$$ gives a smoother output but a slower one. A
-second RC stage, or a higher PWM frequency, reduces ripple without slowing the response as much.
+You're always trading ripple for speed. A bigger $$RC$$ is smoother but slower. A second RC stage, or faster PWM,
+cuts the ripple without slowing things down as much.
 
-## Matching levels and loading
+## Two details that matter
 
-Two details made the difference between a bench demo and a reliable setup:
+First, buffer the filter. With a 10 kΩ resistor in the filter, the controller's own input pulls the voltage down
+and shifts the speed. An op amp wired as a voltage follower, right after the capacitor, stops that.
 
-1. **Buffer the filter output.** An RC filter with a 10 kΩ resistor has a high output impedance, so any input
-   resistance in the controller divides the voltage down and shifts the speed. An op-amp voltage follower after the
-   capacitor fixes this.
-2. **Scale to the controller's range.** The Pi tops out at 3.3 V, and many throttles run from a 5 V reference. The
-   same op amp can be wired as a non-inverting amplifier with gain $$1 + R_f/R_g$$. For example,
-   $$R_f = 5$$ kΩ and $$R_g = 10$$ kΩ give a gain of 1.5, scaling 3.3 V to about 5 V. The op amp must be powered
-   from the higher rail and should be able to swing close to it.
+Second, match the range. The Pi only goes up to 3.3 V, and many throttles use a 5 V supply. The same op amp can add
+gain. Wired as a non-inverting amp, its gain is $$1 + R_f/R_g$$. With $$R_f = 5$$ kΩ and $$R_g = 10$$ kΩ the gain
+is 1.5, so 3.3 V becomes about 5 V. Power the op amp from the 5 V side, and pick one that can swing close to its
+supply.
 
-The Pi's ground also has to be tied to the controller's ground. Without a common reference the "voltage" means
-nothing.
+The Pi's ground also has to connect to the controller's ground. A voltage means nothing without a shared zero.
 
-## Generating the PWM
+## Making the PWM
 
-Software PWM on a Linux machine jitters whenever the scheduler is busy, and a filtered output would show that
-jitter as noise. The Pi's hardware PWM channels (on GPIO 12, 13, 18 and 19) don't have this problem. With the
-`pigpio` library it takes a single call:
+Software PWM on Linux jitters whenever the system gets busy. After the filter, that jitter shows up as noise. The
+Pi's hardware PWM pins (GPIO 12, 13, 18 and 19) don't have that problem. With the `pigpio` library it's one call:
 
 ```python
 import pigpio
@@ -84,21 +78,20 @@ def set_throttle(fraction):
 set_throttle(0.0)
 ```
 
-`hardware_PWM` takes its duty cycle in millionths, so `500_000` is 50%.
+`hardware_PWM` takes the duty cycle in millionths, so `500_000` means 50%.
 
-## Failing safe
+## Plan for the crash
 
-If software is going to control a vehicle, decide up front what happens when the software stops. A held PWM
-output keeps the last duty cycle, so if the program crashes, the cart keeps going at that speed. Some precautions
-worth taking:
+If code is driving a vehicle, decide what happens when the code stops. The PWM keeps its last setting. If the
+program crashes at half speed, the cart keeps going at half speed. A few things help:
 
-- Add a pulldown so the throttle reads zero when the Pi is unpowered or its pin is floating.
-- Use a watchdog that sets the throttle to zero if commands stop arriving.
-- Keep the cart's own key switch and brake within reach.
-- Test with the drive wheels off the ground first.
+- A pulldown resistor, so the throttle reads zero if the Pi loses power or the pin floats.
+- A watchdog that sets the throttle to zero if commands stop coming in.
+- The cart's own key switch and brake, kept within reach.
+- Testing with the wheels off the ground first.
 
-The same pattern of PWM, RC filter and op-amp buffer works for any device with a voltage control input: lab power
-supplies with remote programming, analog setpoints on industrial drives, or bias voltages for sensors.
+This same trick (PWM, an RC filter and an op amp) works for anything with a voltage control input. That includes
+lab power supplies, motor drives and sensor bias lines.
 
-*Adapted from a shorter note on [my personal blog](https://www.jacobmiske.com/2019/08/hacked-into-speed-controller-for.html).
+*Based on a shorter note on [my personal blog](https://www.jacobmiske.com/2019/08/hacked-into-speed-controller-for.html).
 See also my [embedded notes](/embedded_basics/) on PWM and servos.*
