@@ -76,9 +76,8 @@ Original prompt for practice:
 > *Claim:* Societies benefit more from funding basic scientific research than from funding research aimed at
 > specific practical applications.
 >
-> *Instructions:* Write a response in which you discuss the extent to which you agree or disagree with the claim. In
-> developing and supporting your position, describe specific circumstances in which adopting the claim would or would
-> not be advantageous.
+> *Task:* Say how far you agree with the claim and why. Give specific situations where following it would help and
+> where it would backfire.
 
 A possible five-minute outline:
 

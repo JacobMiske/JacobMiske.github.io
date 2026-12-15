@@ -26,17 +26,21 @@ My way of getting started with Ruby and Jekyll. Using to manage my various notes
 
 - [x] Add sections for AWS and Azure learning
 - [x] Write function for multiple choice question (javascript)
-- [ ] Add more structure to the ToCs (tables of content)
-- [ ] Outline goals for each section
+- [x] Add more structure to the ToCs (tables of content)
+- [x] Outline goals for each section
 - [ ] Self set deadlines for the goals
 
 ## Author
 
 Edited by Jacob Miske.
 
-Bootstrapped from code by:
-- [Tania Rascia](https://www.taniarascia.com)
+Bootstrapped from [startjekyll](https://github.com/taniarascia/startjekyll) by
+[Tania Rascia](https://www.taniarascia.com), used under the MIT License. Her copyright notice is kept in [LICENSE](LICENSE).
 
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+The exception is [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), which is the
+[Contributor Covenant](https://www.contributor-covenant.org) and is licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), not MIT.

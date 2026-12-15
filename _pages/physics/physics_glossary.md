@@ -80,9 +80,10 @@ green and blue. The per-pixel spectra are used to identify materials or detect p
 ## M
 
 ### Magnetron
-A vacuum tube that generates microwaves. Electrons emitted from a central cathode are bent by a magnetic field into
-curved paths that sweep past a ring of resonant cavities in the anode, exciting oscillations in them, somewhat as
-blowing across a bottle's mouth makes it sound. Magnetrons power microwave ovens (2.45 GHz) and many radars.
+A vacuum tube that turns DC power into microwaves. Electrons leave a hot center rod and a magnet curls their paths so
+they skim past small cavities cut into the surrounding copper block. Each cavity rings at a set frequency as the
+electrons pass, and those oscillations are the microwave output. Magnetrons power microwave ovens (2.45 GHz) and many
+radars.
 
 ### Mass spectrometry
 A technique that ionizes a sample and sorts the ions by mass-to-charge ratio, classically by bending them in a
@@ -147,14 +148,15 @@ Measurement of a spectrum: separating a signal into its components (for example 
 masses) and measuring how much of each is present. A spectrometer is the instrument that does this.
 
 ### Spectroscopy
-The study of how matter interacts with electromagnetic radiation as a function of wavelength or energy. It reveals the
-composition and electronic and molecular structure of samples from single molecules to distant galaxies, and underpins
-techniques from UV-Vis absorption to medical imaging. See [EM Spectrum](/physics_em_spectrum/).
+Measuring how a sample absorbs or gives off light at each wavelength. The pattern works like a fingerprint: it tells
+you what the sample is made of and how its atoms and molecules are arranged. The same idea works in a lab cuvette and
+on a star's light, and it's behind tools from UV-Vis spectrometers to MRI. See [EM Spectrum](/physics_em_spectrum/).
 
 ## T
 
 ### Taxonomy
-The practice and science of classifying things or concepts, including the principles behind the classification.
+Sorting things into named groups, and the rules for deciding which group each thing belongs in. Biology's
+kingdom-to-species system is the classic example.
 
 ## U
 

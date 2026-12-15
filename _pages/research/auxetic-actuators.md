@@ -19,16 +19,17 @@ slow, inefficient or prone to wear.
 
 ## The approach
 
-Instead, the actuator is purely electromechanical: a servo drives a **double-layered polyhedral auxetic** shell, a
-structure that expands evenly in every direction when it's opened. Because each unit is self-contained, several can
-be linked together. Choosing the auxetic geometry came down to symmetry, picking a framework that grows the same way
-in all directions.
+We skipped fluids and heat entirely. A single servo motor opens and closes a shell made of linked plates, a kind of
+**auxetic** structure that gets bigger in every direction at once when you pull on it. (Think of a Hoberman sphere,
+the toy that expands from a ball to a globe.) We picked the shape for its symmetry, so it grows evenly instead of
+bulging one way. Each unit carries its own motor, so you can chain them together like train cars.
 
 ## Results
 
-- One actuator expands its radius to about 119% of its original size and pushes with about 90 N of force.
-- It stays compact and cycles between expanded and contracted quickly.
-- Three linked actuators made a robot that crawls vertically up the inside of a tube.
+- Fully opened, one unit's radius grows to about 119% of its closed size, and it can push with roughly 90 N, about
+  the weight of a 9 kg mass.
+- It's small when closed and switches between sizes fast.
+- We chained three units into a robot that inches its way straight up the inside of a pipe, like an inchworm.
 
 ## My role
 

@@ -6,6 +6,9 @@ description: Lecture notes from MIT 8.21 (Physics of Energy) on fission, fusion,
 mathjax: true
 ---
 
+These are notes I took for lecture 19 of MIT's 8.21, The Physics of Energy. They're my own summary written from my
+notes, not official course material, and the sources I used to check facts are cited inline.
+
 ### Outline of the nuclear lecture
 
 - Fission and fusion

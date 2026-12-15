@@ -23,15 +23,15 @@ takes far too much energy for something a person carries.
 
 ## The approach
 
-A **Smart Moisture Absorbing Foam (SMAF)** soaks water out of the air with a network of hygroscopic and deliquescent
-materials held on a porous biopolymer foam. To get the water back out, you squeeze it. Compression switches the
-material from water-loving to water-repelling, so it releases water mechanically instead of with heat.
+The answer was a **Smart Moisture Absorbing Foam (SMAF)**. Think of a sponge that pulls water vapor out of the air
+by itself, because it's loaded with salts and polymers that love water. The clever part is getting the water back:
+you squeeze the foam, and that wrings the water out. No heater, no big battery.
 
 ## The device
 
-The second half of the program built the foam into a man-portable device. A battery-powered fan pulls air through a
-bed of SMAF, and the operator turns a crank that compresses the bed and releases the collected water. The team
-reported output of roughly 5.5 to 7.5 liters of water per day in a device weighing under 2.5 kg.
+The other half of the work was packing that foam into something a person could carry. A small fan moves air over
+a bed of foam. When the foam is full, you turn a hand crank to press it, and water drips out. The target was several
+liters of drinking water a day (the team reported 5.5 to 7.5 L) from a unit lighter than 2.5 kg.
 
 ## Context and my role
 

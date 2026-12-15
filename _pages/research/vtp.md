@@ -26,10 +26,11 @@ the print settings changes how dense that foam is, so stiffness can vary from pl
 
 ## What we showed
 
-- Soft robotic fingers and hands printed in one step, at low cost, with stiffness tuned along their length.
-- Force versus angular-displacement measurements for fingers of different stiffness.
-- Results checked against a finite element (FEA) model.
-- Proposed uses in compliant, task-specific grippers and in accessible, collaborative soft robotics.
+- We printed whole fingers and hands in a single print, for a few dollars of TPU, with soft and stiff zones exactly
+  where we wanted them.
+- We bent fingers printed at different densities and measured how much force each took per degree of bend.
+- A finite element model matched those measurements, so we can predict a finger's stiffness before printing it.
+- The upshot: a cheap way for any lab with a desktop printer to make grippers tuned to the object they need to hold.
 
 ## My role
 

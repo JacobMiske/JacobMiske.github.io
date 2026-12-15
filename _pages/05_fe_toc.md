@@ -16,6 +16,16 @@ Everything here is written in my own words and the practice problems are origina
 official reference for the exam is the free NCEES FE Reference Handbook. Use it alongside
 these notes.
 
+## Goals for these notes
+
+- **Be ready to pass the FE Mechanical exam** with one set of notes and the handbook.
+- **Cover all 14 knowledge areas.** The coverage table below shows what's written and what's still missing.
+- **Tie every equation to the handbook.** On exam day the NCEES handbook is the only reference, so each page points
+  to where its equations live there. The goal is to find equations fast, not memorize them.
+- **Practice with original problems.** Each topic gets worked examples with numbers, and the practice pages add
+  timed-style questions.
+- **Bank the easy points.** Short pages for the quick areas (math, economics, ethics) so those questions go fast.
+
 ## Exam format
 
 As described by NCEES at the time of writing (check [ncees.org](https://ncees.org/exams/fe-exam/)
@@ -47,8 +57,8 @@ revises specifications, so confirm against the current version on ncees.org.
 | 5 | Electricity and Magnetism | 5–8 | [Electricity and Magnetism](/fe_electricity/) |
 | 6 | Statics | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/) |
 | 7 | Dynamics, Kinematics, and Vibrations | 10–15 | [Dynamics and Vibrations](/fe_dynamics_vibrations/) |
-| 8 | Mechanics of Materials | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/), [Thermal Stress and Pressure Vessels](/fe_ch19_review/) |
-| 9 | Material Properties and Processing | 7–11 | (not yet written) |
+| 8 | Mechanics of Materials | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/), [Thermal Stress and Pressure Vessels](/fe_thermal_stress_vessels/) |
+| 9 | Material Properties and Processing | 7–11 | Planned |
 | 10 | Fluid Mechanics | 10–15 | [Fluid Mechanics](/fe_fluids/) |
 | 11 | Thermodynamics | 10–15 | [Thermodynamics](/fe_thermo/), [Refrigeration and HVAC](/fe_equations_ref_hvac/) |
 | 12 | Heat Transfer | 7–11 | [Heat Transfer](/fe_heat_transfer/) |
@@ -106,26 +116,68 @@ The plan I am following, roughly 8 to 12 weeks at a few hours a week:
 Exam-day habits: flag and skip anything taking more than about 4 minutes, use the full time,
 and never leave a question blank, since there is no penalty for guessing.
 
-## Topic notes
+## Notes by study phase
 
-- [Statics and Mechanics of Materials](/fe_statics_mechmat/)
-- [Dynamics, Kinematics and Vibrations](/fe_dynamics_vibrations/)
-- [Thermodynamics](/fe_thermo/)
-- [Refrigeration and HVAC](/fe_equations_ref_hvac/)
-- [Fluid Mechanics](/fe_fluids/)
-- [Heat Transfer](/fe_heat_transfer/)
-- [Electricity and Magnetism](/fe_electricity/)
-- [Thermal Stress, Pressure Vessels and Torsion](/fe_ch19_review/)
-- [Engineering Economics](/fe_econ/)
-- [Mathematics and Statistics](/fe_math_stats/)
-- [FE Handbook Notes](/fe_handbook/): a map of the reference handbook plus mechanical design equations
+The notes are grouped to match the study plan above. Work through them in this order.
+
+### Phase 1: Mechanics (about a third of the exam)
+
+Goal: solve statics, materials and dynamics problems quickly and without sign errors.
+
+| Page | Knowledge areas |
+|---|---|
+| [Statics and Mechanics of Materials](/fe_statics_mechmat/) | 6, 8 |
+| [Thermal Stress, Pressure Vessels and Torsion](/fe_thermal_stress_vessels/) | 8, 14 |
+| [Dynamics, Kinematics and Vibrations](/fe_dynamics_vibrations/) | 7 |
+
+### Phase 2: Thermal-fluids (another third)
+
+Goal: get fluent with the steam tables, the Moody diagram and the psychrometric chart.
+
+| Page | Knowledge areas |
+|---|---|
+| [Thermodynamics](/fe_thermo/) | 11 |
+| [Refrigeration and HVAC](/fe_equations_ref_hvac/) | 11 |
+| [Fluid Mechanics](/fe_fluids/) | 10 |
+| [Heat Transfer](/fe_heat_transfer/) | 12 |
+
+### Phase 3: Design, materials and controls
+
+Goal: know where the design equations are in the handbook, and how to use them.
+
+| Page | Knowledge areas |
+|---|---|
+| [FE Handbook Notes](/fe_handbook/): a map of the handbook plus design equations | 14 |
+| Material Properties and Processing (planned) | 9 |
+| Measurements, Instrumentation and Controls (planned) | 13 |
+
+### Phase 4: Quick points
+
+Goal: answer these short questions fast to save time for the long ones.
+
+| Page | Knowledge areas |
+|---|---|
+| [Mathematics and Statistics](/fe_math_stats/) | 1, 2 |
+| [Engineering Economics](/fe_econ/) | 4 |
+| [Electricity and Magnetism](/fe_electricity/) | 5 |
+| [Ethics](#ethics) (summary below) | 3 |
 
 ## Practice
 
-- [FE Mechanical Practice Questions](/mechanical_fe_questions/): 13 original problems with worked solutions
-- [General FE Questions](/general_fe_questions/): units and algebra warm-ups, with a self-check box
-- [General FE Examples](/general_fe_examples/): unit-conversion worked examples
-- [Practice question index](/fe_questions/)
+Goal: work under exam conditions, about 3 minutes a question.
+
+| Page | What it has |
+|---|---|
+| [FE Mechanical Practice Questions](/mechanical_fe_questions/) | 13 original problems with worked solutions |
+| [General FE Questions](/general_fe_questions/) | Units and algebra warm-ups, with a self-check box |
+| [General FE Examples](/general_fe_examples/) | Unit-conversion worked examples |
+| [Practice question index](/fe_questions/) | All practice pages in one list |
+
+## Still to write
+
+- A Material Properties and Processing page (area 9).
+- A Measurements, Instrumentation and Controls page (area 13).
+- More practice problems, aiming for at least five per knowledge area.
 
 ## Ethics
 

@@ -2,13 +2,18 @@
 layout: page
 title: Azure Notes
 permalink: /azure_notes
+description: My study notes for Azure Fundamentals (AZ-900), written in my own words.
 ---
+
+These are my own study notes for the Azure Fundamentals (AZ-900) exam. For the official material, use
+[Microsoft Learn](https://learn.microsoft.com/training/). Service names change often, so check the docs before
+relying on anything here.
 
 #### Core Cloud Services - Azure Architecture and Service Guarentees
 Region is a geographical area with at least one datacenter. When a resource is deployed on Azure, the user 
 chooses the region where the resource is deployed. Exceptions are some services are only available in some 
 regions, such as VM size or storage types. Some global Azure services do not need the user to select a region 
-such as the Azure Active Directory, Traffic Manager, or DNS. Over 54 total regions.
+such as Microsoft Entra ID (formerly Azure Active Directory), Traffic Manager, or DNS. Over 54 total regions.
 
 Availability Zones
 
@@ -78,175 +83,100 @@ Development: Code-first (imperative) VS designer-first (declaritive)
 
 Connectivity: Dozen built-in binding types, write code for customs VS large collection of connectors, 
 
+
 ## Azure Data Storage Options
-How Azure can meet business storage needs:
+My one-line take on each storage service, and when I'd reach for it.
 
-### Azure SQL Database: 
-A relational DAAS based on the latest stable version of the Microsoft SQL Server database engine. 
+### Azure SQL Database
+- Managed SQL Server in the cloud (PaaS). Microsoft handles patching, backups and upgrades.
+- To move an existing on-prem SQL Server: run the Data Migration Assistant first to find problems, fix them, then
+  let the Azure Database Migration Service do the move with little downtime.
 
-You can migrate existing SQL Server databases with minimal downtime using the Azure Database Migration service.
+### Azure Cosmos DB
+- NoSQL database that replicates across regions. No fixed schema.
+- Good when users all over the world read and write the same data and you need low latency everywhere.
 
-The service uses the Microsoft Data Migration Assistant, it generates assessment reports that provide recommendations to
-help guide the user through any required changes prior to a migration. Once you assess and perform any 
-remediation required, you're ready to begin the mibration process. The Azure Database Migration Service performs all of
-the migration process. 
+### Azure Blob Storage
+- Object storage for anything unstructured: images, video, backups, logs.
+- Scales to huge amounts of data and many uploads at once, reachable over HTTP(S) from anywhere.
 
-### Azure Cosmos DB: 
-A globally distributed database service. It supports schema-less data that lets you build highly 
-responsive and Always On applications to support constantly changing data. You can use this feature to store data that 
-is updated and maintained by users around the world.
+### Azure Data Lake Storage
+- Blob storage plus a hierarchical file system, aimed at big-data analytics.
+- Holds structured and unstructured data side by side so analytics tools can run over all of it.
 
-### Azure Blob Storage: 
-An unstructured storage. Meaning there are no restrictions on the kinds of data it can hold. Blobs 
-are highly scalable and apps work with blobs in much the same way as they would work with files on a disk, such as
-reading and writing data. Blob Storage can manage thousands of simultaneous uploads, massive amount of video data,
-constantly growing log files, and can be reached from anywhere with an internet connection.
+### Azure Files
+- Managed file shares you mount over SMB (or NFS). Works from Windows, Linux and macOS, in the cloud or on-prem.
+- Handy for "lift and shift" apps that expect a shared drive.
 
-### Azure Data Lake Storage:
-
-The Data Lake feature allows you to perform analytics on your data usage and prepare reports. Data Lake is a large
-repository that stores both structured and unstructued data.
-
-Azure Data Lake Storage combines the scalability and cost benefits of object storage with the reliability and 
-performance of the Big Data file system capabilities. The following illustration shows how Azure Data Lake stores all 
-your business data and makes it available for analysis.
-
-Azure Files: Azure Files gives fully managed file shares in the cloud accessible via the industry standard Server 
-Message Block (SMB) protocal. Azure file shares can be mounted by cloud or on-premises deployments of Windows, Linux,
-and macOS.
-
-### Azure Queue:
-
-Azure Queue storage is a service for storing large numbers of messages that can be accessed from anywhere in
-the world. Queue storage can be used to help build flexible applications and separate functions for better
-durability across large workloads. 
-
-- Create a backlog of work and to pass messages between different Azure web servers.
-- Distribute load among different web servers/infrastructure and to manage bursts of traffic.
-- Build resislience against component failure when multiple users access your data at the same time.
+### Azure Queue Storage
+- Simple message queue for passing work between parts of an app.
+- Uses: build up a backlog of jobs, smooth out traffic spikes, and keep one component's failure from taking down the rest.
 
 ### Disk Storage
-Provides disks for VM, apps, and other services to access and use as they need. Variety of SSH and HDDs options
-to choose from.
+- Managed disks (SSD or HDD) attached to VMs.
 
-Storage Tiers:
+Access tiers for blobs: Hot (used often), Cool (used rarely), Archive (almost never, slow to retrieve, cheapest).
 
-Hot storage tier, Cold storage tier, and Archive storage tier.
-
-Encryption and Replication:
-
-Azure Storage Service Encryption (SSE) and Client-side encryption.
+Encryption: data is encrypted at rest by default (Storage Service Encryption). You can also encrypt on the client side
+before uploading.
 
 ## Azure Networking Options
-- How an Azure VPM provides secure network comms among resources such as VMs and other networks.
-- What high availability and resiliency mean and how Azure Load Balancer can increase resiliency within a single 
-geographic region.
-- What latency is and how Traffic Manager helps reduce network latency and provides resiliency across geo regions.
+Topics in this module: virtual networks, load balancing within a region, and routing traffic across regions.
 
-There are several strategies employed by software architects and designers to make these complex systems easier to 
-build, manage, and maintain. Let's look at a few of them, starting with loosely coupled architectures.
-
-An N-tier arch. is loosely architected. The web tier provides the web interface to users on the browser.
-
-The app tier runs business logic (user#1023 clicked here and there, CRUD).
-
-The data tier includes DB and other storage that hold product info and customer orders.
-
-### Scale with Azure Load Balancer
-If the traffic is a HTTP, a potentially better option is to use Azure Application Gateway. This tool is
-a load balancer designed for web applications. It uses Azure Load Balancer at the transport level (TCP) 
-and applies sophisticated URL based routing rules to support advanced scenarios.
+- **Virtual network (VNet):** private network in Azure so VMs and services can talk to each other securely.
+- **N-tier apps:** split into a web tier (UI), an app tier (business logic) and a data tier (databases). Keeping the
+  tiers loosely coupled makes each one easier to scale and replace.
+- **Azure Load Balancer:** spreads TCP/UDP traffic across VMs in one region. Improves availability.
+- **Application Gateway:** load balancer for HTTP traffic. Can route by URL path, and can add a web application firewall.
+- **Traffic Manager:** DNS-based routing across regions. Sends users to the closest or healthiest endpoint, which cuts
+  latency and survives a region outage.
 
 ## Security, Responsibility, and Trust in Azure
-Every system needs to be built with security in mind. Azure Event Hubs allow you to receive and process millions of 
-events in real-time data each second via dynamic data pipelines. Event hubs also integrates seamlessly with other Azure
-services.
+- Shared responsibility: Microsoft secures the physical datacenters and platform; you secure your data, identities and
+  configuration. The split shifts toward Microsoft as you go from IaaS to PaaS to SaaS.
+- **Microsoft Defender for Cloud** (formerly Azure Security Center) checks your setup and suggests fixes.
 
-There is a security advantage in using the cloud; assuming the cloud is well secured internally.
+### Identity and access
+- **Authentication (AuthN):** proving who you are.
+- **Authorization (AuthZ):** deciding what you're allowed to do once you're in.
+- Identity service: **Microsoft Entra ID** (formerly Azure AD). Add MFA wherever you can.
 
-A good place to check for Azure solutions is the Azure Security Center.
+### Encryption
+- **Symmetric:** one shared key both encrypts and decrypts. Fast.
+- **Asymmetric:** a public key and a private key. Used in TLS (HTTPS) and digital signatures.
+- Keys and secrets belong in **Azure Key Vault**, not in code.
 
-#### Identity and Access
-Two fundamental concepts need to be differentiated when talking about identity and access control. 
+### Network protection
+- Network security groups and Azure Firewall allow or block traffic by IP address, port and protocol.
+- Layer defenses: perimeter, network, compute, app, data. If one fails, the next still helps.
 
-- Authentication: is the process of establishing the identity of a person or service looking to access a resource. It
-involves the act of challenging a party for legitimate credentials, and provides the basis for creating a security 
-principle for IAM use. It establishes if they are who they say they are. (AuthN)
+### Related: Event Hubs
+- Ingests huge streams of events (telemetry, logs, clicks) in real time for downstream processing.
 
-- Authorization: is the process of establishing what level of access an authenticated person or service has. It specifies
-what data they're allowed to access and what they can do with it. (AuthZ)
+## Governance
+Governance matters once you have several teams, several subscriptions, or rules you're required to follow.
 
-#### Encryption
+- **Azure Policy:** rules about resources themselves. For example: only allow certain regions, require HTTPS on web apps,
+  block a VM size. It checks new deployments and flags existing resources that don't comply.
+- **RBAC (role-based access control):** rules about people. Who can do what, at what scope (subscription, resource
+  group, resource).
+- Quick way to tell them apart: RBAC controls *what users can do*; Policy controls *what resources can look like*.
+- **Azure Blueprints:** packaged a set of role assignments, policy assignments, ARM templates and resource groups so a
+  compliant environment could be stamped out repeatedly. Microsoft is retiring Blueprints; the replacement is
+  **Template Specs** plus **Deployment Stacks**.
 
-Encryption is the process of making data unreadable and unusable to unauthorized users. To use or read the encrypted 
-data, it must be decrypted, which requires use of a key. There are two top-level types of encryption. Symmetric and 
-asymmetric.
+## Azure Resource Manager (ARM)
+The management layer behind every way of working with Azure:
 
-- Symmetric encryption: Uses the same key to encrypt and decrypt the data. 
-
-- Asymmetric encryption: Uses a public key and a private key. Useds for things like Transport Layer Security (TLS)
-which is used online (HTTPS) and data signing.
-
-#### Protect Your Network
-
-Internet protection: use a firewall, a service that grants access based on the IP address of the requests. 
-
-OKR: Objective and Key Result
-
-### Apply and Monitor Infrastructure
-
-Good governance is needed when:
-
-- You have multiple engineering teams working in Azure
-- You have multiple subscriptions in your tenant
-- You have regulatory requirements that must be enforced
-- You want to ensure standards are followed for all IT allocated resources
-
-Define IT compliance with Azure Policy, this azure service used to create, assign, and manage policies. These policies 
-enforce different rules and effects over your resources so that those resources are compliant with corporate standards.
-
-How are Azure Policy and RBAC different? RBAC focuses on user actions at different scopes. You may be added to the 
-contributor role for a resource group, allowing you to make changes ot anything in a resource group. However, Azure 
-Policy focues on resource properties during deployment and for already-existing resources. Azure Policy, unlike RBAC, is
-a default allow and explicit deny system.
-
-Policy definition: expressed what to evaluate and what action to take. For example, you could ensure all public websites
-are secured with HTTPS, prevent certain storage from being created, or force a version of SQL Server to use.
-
-#### Azure Blueprints
-
-Adhering to security and compliance requirements can be lengthy and difficult and time-consuming. To help with audits, 
-traceability, and compliance of deployments, use Azure Blueprint artifacts and tools.
-
-Azure Blueprints is a declarative way to orchestrate the deployment of various resource templates and other artifacts,
-such as:
-
-- Role Assignments
-- Policy Assignments
-- Azure Resource Manager Template
-- Resource groups
-
-Azure blueprints are useful in Azure DevOps scenarios, where blueprints are associated with specific build artifacts
-and release pipelines, they can be tracked more rigorously. 
-
-The process of implementing Azure Blueprints consists of these high-level steps:
-
-- Create an Azure Blueprint
-- Assign the Blueprint
-- Track the blueprint assignments
-
-## Azure Resource Manager
-
-- Azure Portal
+- Azure portal
 - Azure PowerShell
 - Azure CLI
-- Templates
-- Azure SDKs (.NET or Java)
+- ARM and Bicep templates
+- Azure SDKs (.NET, Java, Python and others)
 
 ## Predict Costs and Optimize Spending for Azure
-
-Each meter tracks a particular kind of useage. A meter might track bandwidth usage, number of operations, size, etc.
-
-The term zone is for billing purposes only, and the full term Availability Zone refers to the failure protection that
-Azure provides for datacenters.
-
+- Billing is by **meters**: each meter counts one kind of usage, like hours of compute, GB stored or GB transferred out.
+- Data transfer is priced by billing **zone**. A billing zone is a group of regions, and has nothing to do with
+  Availability Zones.
+- Tools: the Pricing Calculator (estimate before you build), the TCO Calculator (compare with on-prem), and Cost
+  Management (track and budget once you're running).

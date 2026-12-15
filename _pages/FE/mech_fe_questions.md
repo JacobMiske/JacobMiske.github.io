@@ -2,7 +2,7 @@
 layout: page
 title: FE Mechanical Practice Questions
 permalink: /mechanical_fe_questions/
-description: Twelve original FE Mechanical style multiple-choice practice problems with worked solutions, covering design, thermal-fluids, materials, controls and measurement.
+description: Thirteen original FE Mechanical style multiple-choice practice problems with worked solutions, covering design, thermal-fluids, materials, controls and measurement.
 mathjax: true
 ---
 

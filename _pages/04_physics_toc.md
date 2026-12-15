@@ -6,36 +6,86 @@ description: A structured set of physics reference notes, from statics through r
 mathjax: true
 ---
 
-These are my physics reference notes, organized the way an engineer tends to need them: the governing equations with
-variables and SI units spelled out, a note on intuition and common mistakes, and a few worked examples with numbers.
-They lean toward mechanics, energy and nuclear engineering.
+These are my physics reference notes. They're set up the way an engineer tends to need them, and they lean toward
+mechanics, energy and nuclear engineering.
 
-### 1. Mechanics
+## Goals for these notes
 
-- 1.1 [Statics](/physics_statics/): equilibrium, free body diagrams, supports, friction, beam reactions
-- 1.2 [Dynamics](/physics_dynamics/): kinematics, Newton's laws, energy and momentum, circular motion, rigid-body rotation
+- **One place to look things up.** Each page gives the main equations, with every variable and SI unit spelled out.
+- **Build intuition, not just recall.** Each page says what the equations mean, and where people usually slip.
+- **Use real numbers.** Each page has a few worked examples you can check by hand.
+- **Back up the FE notes.** The mechanics, circuits and thermo pages give the theory behind the
+  [FE exam notes](/fe_toc/), which focus on solving problems fast.
+- **Support my research.** The nuclear and spectrum pages cover what I use in radiation detection and reactor work.
 
-### 2. Electricity and Magnetism
+## How each page is laid out
 
-- 2.1 [Electromagnetism Basics](/physics_em/): Coulomb, Gauss, Ampère and Faraday laws, Lorentz force, Maxwell's equations
-- 2.2 [DC and AC Circuits](/physics_circuits/): Kirchhoff's laws, RC transients, phasors and impedance, AC and three-phase power
-- 2.3 [AC Phases](/electricalphase/): how generators make single- and three-phase power
+1. The core ideas and equations, with units.
+2. Intuition and common mistakes.
+3. Worked examples.
+4. Links to related pages and outside sources.
 
-### 3. Energy and Thermodynamics
+## Reading paths
 
-- 3.1 [Thermodynamics Fundamentals](/physics_thermo/): the four laws, ideal gases, entropy, Carnot limit, heat transfer
-- 3.2 [Physics of Energy notes](/energyphysics/): reading notes on mechanical, electromagnetic, thermal, solar and wind energy
+| If you're... | Read in this order |
+|---|---|
+| Studying for the FE | 1.1 → 1.2 → 2.2 → 3.1, then the matching [FE pages](/fe_toc/) |
+| New to nuclear engineering | 5.1 → 4.1 → 4.2 |
+| Working on energy systems | 3.1 → 3.2 → 2.3 |
 
-### 4. Nuclear
+## 1. Mechanics
 
-- 4.1 [Nuclear Fission, Fusion and Reactivity](/physics_nuclear/): binding energy, fission and fusion, the multiplication factor, reactivity units, delayed neutrons, reactor kinetics, xenon poisoning
-- 4.2 [8.21 Lecture 19: Nuclear Overview](/821L19/): lecture notes on fission, fusion and the uranium resource
+Goal: solve force, motion and energy problems from a free body diagram.
 
-### 5. Electromagnetic Spectrum and Spectroscopy
+| Page | What it covers |
+|---|---|
+| 1.1 [Statics](/physics_statics/) | Equilibrium, free body diagrams, supports, friction, beam reactions |
+| 1.2 [Dynamics](/physics_dynamics/) | Kinematics, Newton's laws, energy and momentum, circular motion, rigid-body rotation |
 
-- 5.1 [Electromagnetic Spectrum](/physics_em_spectrum/): photon energy, spectral bands, blackbody radiation, UV-Vis, ionizing radiation, Cherenkov light
-- 5.2 [Beer-Lambert Law](/beerlambert/): absorbance and concentration in UV-Vis spectrophotometry
+## 2. Electricity and magnetism
 
-### Reference
+Goal: go from Maxwell's equations to the circuits and power systems engineers actually build.
 
-- [Physics Glossary](/physicsglossary/): short definitions of terms used across these pages
+| Page | What it covers |
+|---|---|
+| 2.1 [Electromagnetism basics](/physics_em/) | Coulomb, Gauss, Ampère and Faraday laws, the Lorentz force, Maxwell's equations |
+| 2.2 [DC and AC circuits](/physics_circuits/) | Kirchhoff's laws, RC transients, phasors and impedance, AC and three-phase power |
+| 2.3 [AC phases](/electricalphase/) | How generators make single- and three-phase power |
+
+## 3. Energy and thermodynamics
+
+Goal: track energy through a system, and know the limits on turning heat into work.
+
+| Page | What it covers |
+|---|---|
+| 3.1 [Thermodynamics fundamentals](/physics_thermo/) | The four laws, ideal gases, entropy, the Carnot limit, heat transfer |
+| 3.2 [Physics of Energy notes](/energyphysics/) | Reading notes on mechanical, electrical, thermal, solar and wind energy |
+
+## 4. Nuclear
+
+Goal: understand where nuclear energy comes from and how a reactor is kept under control.
+
+| Page | What it covers |
+|---|---|
+| 4.1 [Fission, fusion and reactivity](/physics_nuclear/) | Binding energy, fission and fusion, the multiplication factor, reactivity units, delayed neutrons, reactor kinetics, xenon poisoning |
+| 4.2 [8.21 Lecture 19: nuclear overview](/821L19/) | Lecture notes on fission, fusion and uranium supply |
+
+## 5. Light and spectroscopy
+
+Goal: link photon energy to what a detector or spectrometer measures.
+
+| Page | What it covers |
+|---|---|
+| 5.1 [Electromagnetic spectrum](/physics_em_spectrum/) | Photon energy, spectral bands, blackbody radiation, UV-Vis, ionizing radiation, Cherenkov light |
+| 5.2 [Beer-Lambert law](/beerlambert/) | Absorbance and concentration in UV-Vis spectroscopy |
+
+## Reference
+
+- [Physics glossary](/physicsglossary/): short definitions of terms used across these pages.
+
+## Next up
+
+- **Fluids:** pressure, buoyancy, Bernoulli, and when it breaks down.
+- **Waves and acoustics:** standing waves and resonance. The [shower room modes](/physics/acoustics/2023/11/15/shower-room-modes.html)
+  post is a start.
+- **Radiation interactions with matter:** to sit between the nuclear and spectrum pages.

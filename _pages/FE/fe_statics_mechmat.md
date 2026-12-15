@@ -115,7 +115,7 @@ Thermal strain and the stress that develops if the bar is fully restrained:
 
 $$ \varepsilon_{th} = \alpha\,\Delta T, \qquad \sigma_{th} = -E\alpha\,\Delta T $$
 
-(compressive for heating). See also my [thermal stress and pressure vessel notes](/fe_ch19_review/).
+(compressive for heating). See also my [thermal stress and pressure vessel notes](/fe_thermal_stress_vessels/).
 
 ### Torsion of circular shafts
 

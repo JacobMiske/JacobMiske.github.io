@@ -24,16 +24,55 @@ The test changed on September 22, 2023. The current version:
 Wrong answers carry no penalty, so never leave a question blank. The [syllabus page](/gre_syllabus/) has the full
 breakdown and links to the ETS sources.
 
-## Pages
+## Goals for these notes
+
+- **Cover all three scored parts**, with one page each for Quant, Verbal and Writing.
+- **Teach strategy, not just content.** For each question type: how to spot it, how to attack it, and what traps to
+  expect.
+- **Keep it current.** The notes follow the shorter test that started in September 2023, and link to ETS for
+  anything that may change.
+- **Give a plan you can follow.** The study plan below is a week-by-week schedule that links to the right page each week.
+
+## Pages by section
+
+### The whole test
+
+Goal: know the format so well that test day holds no surprises.
 
 | Page | What it covers |
 |---|---|
 | [GRE Syllabus](/gre_syllabus/) | Format, timing, adaptivity, question types, scoring |
+| [Practice Questions](/gre_questions/) | Original practice questions with worked answers, across all sections |
+
+### Quantitative Reasoning
+
+Goal: no surprises on the math, and a fast way into every Quantitative Comparison.
+
+| Page | What it covers |
+|---|---|
 | [Quantitative Reasoning Review](/gre_quant/) | Formulas by topic, strategies for each question type, Quantitative Comparison |
+
+### Verbal Reasoning
+
+Goal: predict the answer before reading the choices, and know the words that keep showing up.
+
+| Page | What it covers |
+|---|---|
 | [Verbal Reasoning Strategies](/gre_verbal/) | Text Completion, Sentence Equivalence, Reading Comprehension |
-| [Analytical Writing Guide](/gre_writing/) | The "Analyze an Issue" essay, a 30-minute plan and an outline template |
 | [GRE Vocabulary](/gre_vocab/) | About 85 common GRE words with definitions and example sentences |
-| [Practice Questions](/gre_questions/) | Original practice questions with worked answers |
+
+### Analytical Writing
+
+Goal: a clear, well-organized essay in 30 minutes, every time.
+
+| Page | What it covers |
+|---|---|
+| [Analytical Writing Guide](/gre_writing/) | The "Analyze an Issue" essay, a 30-minute plan and an outline template |
+
+## Still to write
+
+- More Quant practice on data interpretation, the question type that takes the most time.
+- Two sample Issue essays, with notes on how each would score.
 
 ## A 6–8 week study plan
 

@@ -8,24 +8,19 @@ description: Chapter notes on Steve McConnell's Code Complete (2nd edition), a r
 Reading notes on *Code Complete* (2nd edition) by Steve McConnell.
 
 
-If you haven't had much formal training, you are in good company: about 50,000 new developers
-enter the professional world each year (BLS 2004), but only 35,000 degrees are awarded
-each year.
+These are my own notes and summaries, not excerpts. If something here is useful, the book is worth buying.
 
-### Key Benefits
-- Complete software-construction reference
-- Ready-to-use checklists
-- State of the art info
-- Larger perspective
-- Absence of hype
-- Concepts applicable to most common languages
-- Code examples
+### Why I'm reading it
 
-### Why was this written?
+The preface makes the point that a lot of working programmers never had formal software training. That's me: I
+came to code through mechanical and nuclear engineering. What I want from the book:
 
-- Topic of construction neglected
-- Construction is important
-- No comparable book is written
+- One reference for the day-to-day craft of writing code, not just theory.
+- Checklists I can use on my own projects.
+- Advice that isn't tied to one language or one trend.
+
+McConnell's case for writing it is that construction, the actual building of the code, gets less attention in books
+than requirements or project management, even though it's where most of the work happens.
 
 # Notes
 
@@ -51,11 +46,12 @@ Need to strike a balance between too much red tape and too little. This book foc
 on the coding and debugging side of the process.
 
 ### 1.2: Why is Software Construction Important?
-- Construction is a large part of software development
-- Construction is the central activity in software development
-- With a focus on construction, the individual can improve enormously
-- Construction's product, source code, is only accurate description of the software.
-- Construction is guaranteed to be done.
+My summary of the argument:
+- It's where most of the time on a project goes.
+- Everything else (requirements, design, testing) feeds into it or checks it.
+- It's where one programmer can make the biggest difference to quality.
+- The code is the one description of the software that is always up to date.
+- Planning and docs sometimes get skipped. Writing the code never does.
 
 ### 1.3: How to Read This Book
 Book meant to be read either cover to cover or by topic.
@@ -73,9 +69,8 @@ Developments arise out of analogies. By comparing the complex to the known, we
 can understand insights of the less-familiar topic. This use of metaphor
 is called modeling.
 
-Kinetic theory of gases was based on a "billiard ball" model. Gas molecules were thought to have 
-mass and to collide elastically, as billiard balls do, and many useful theorems were developed from 
-this model.
+Example from physics: kinetic theory treats gas molecules like tiny billiard balls bouncing off each other.
+The model is too simple to be "true", but it explains pressure and temperature well enough to be very useful.
 
 Wave theory of light was also developed from exploring similarities between light and sound.
 
@@ -96,10 +91,10 @@ Software construction is and should be the longest step. Determining what tools 
 process can save hours of headache and time.
 
 ### 3.1 Importance of Prerequisites
-Common denominator of programmers who build high-quality software is their use of high-quality practices. Emphasize 
-quality at the beginning, middle, and end of the project.
+Good software comes from good habits at every stage, not just careful coding at the end. Fixing a requirements
+mistake once the code is written costs far more than fixing it on paper.
 
-The goal is risk reduction: a good project planner clears major risks out of the way as early as possible so that the 
-bulk of the project can proceed as smoothly as possible.
+The point of the prep work is to lower risk. Find the scary unknowns first, while they're cheap to deal with, so the
+rest of the project is routine.
 
 [← Code](/cs/)

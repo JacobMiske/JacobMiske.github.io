@@ -43,6 +43,6 @@ based interval.
 
 Allows you to run code without managing infrustructure like EC2 and auto scaling groups.
 
-Test Axioms:
+Test axioms (my notes from AWS's free "Exam Readiness: Solutions Architect – Associate" course):
 Expect single AZ will never by the answer. AWS managed service always preferred.
 Fault tolerant and high availability are not the same things. Expect that everything will fail at some point.

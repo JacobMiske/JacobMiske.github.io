@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Thermal Stress, Pressure Vessels and Torsion
-permalink: /fe_ch19_review/
+permalink: /fe_thermal_stress_vessels/
 description: My FE review notes on thermal stress, thin- and thick-walled pressure vessels, and torsion of shafts and thin-walled tubes.
 mathjax: true
 ---

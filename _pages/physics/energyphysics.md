@@ -122,7 +122,7 @@ From 2005 to 2020, PV solar usage has doubled every two years or so. In 2016, wo
 capacity was about 300 GW; average delivered power is about 15% of capacity (the capacity factor).
 
 
-## Chapter 28: Wind, A highly valuable resource
+## Chapter 28: Wind
 Of the roughly 173,000 TW of sunlight reaching Earth, about 30% is reflected. The remaining roughly 120,000 TW becomes thermal energy.
 Some of this thermal energy causes differences in temperature and pressure gradients which build to form wind.
 

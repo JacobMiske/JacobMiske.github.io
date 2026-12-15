@@ -276,9 +276,8 @@ $$\binom{7}{3} = \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} = 35$$
 > *Claim:* The best way to prepare students for careers is to teach them specific job skills rather than broad
 > general knowledge.
 >
-> *Instructions:* Write a response in which you discuss the extent to which you agree or disagree with the claim. In
-> developing and supporting your position, consider ways in which the claim might or might not hold true and explain
-> how these considerations shape your position.
+> *Task:* Say how far you agree with the claim and why. Think about cases where it holds and cases where it
+> doesn't, and show how those cases shape your view.
 
 <details markdown="1">
 <summary>Planning notes</summary>

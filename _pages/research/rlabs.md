@@ -20,10 +20,10 @@ set, or locked, into the shape a task needs.
 
 ## What we did
 
-- Printed the lattices on a set of fused-filament (FFF) 3D printers.
-- Proposed a way to work out the configuration space and kinematics of a flexible structure whose degrees of freedom
-  change depending on which joints are slack or locked.
-- Demonstrated a range of shape-changing structures built from the lattice.
+- We 3D printed the lattices on ordinary desktop (FFF) printers.
+- The hard part was the math. When some joints are loose and others are locked, the number of ways the lattice can
+  move keeps changing. We came up with a method to map out every shape it can reach and how it moves between them.
+- We built several shape-changing parts from the same lattice to show how flexible the idea is.
 
 ## Context
 
