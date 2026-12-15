@@ -19,7 +19,7 @@ these notes.
 ## Goals for these notes
 
 - **Be ready to pass the FE Mechanical exam** with one set of notes and the handbook.
-- **Cover all 14 knowledge areas.** The coverage table below shows what's written and what's still missing.
+- **Cover all 14 knowledge areas.** Every area now has notes; the coverage table below maps each one to its page.
 - **Tie every equation to the handbook.** On exam day the NCEES handbook is the only reference, so each page points
   to where its equations live there. The goal is to find equations fast, not memorize them.
 - **Practice with original problems.** Each topic gets worked examples with numbers, and the practice pages add
@@ -58,11 +58,11 @@ revises specifications, so confirm against the current version on ncees.org.
 | 6 | Statics | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/) |
 | 7 | Dynamics, Kinematics, and Vibrations | 10–15 | [Dynamics and Vibrations](/fe_dynamics_vibrations/) |
 | 8 | Mechanics of Materials | 9–14 | [Statics and Mech of Materials](/fe_statics_mechmat/), [Thermal Stress and Pressure Vessels](/fe_thermal_stress_vessels/) |
-| 9 | Material Properties and Processing | 7–11 | Planned |
+| 9 | Material Properties and Processing | 7–11 | [Materials](/fe_materials/) |
 | 10 | Fluid Mechanics | 10–15 | [Fluid Mechanics](/fe_fluids/) |
 | 11 | Thermodynamics | 10–15 | [Thermodynamics](/fe_thermo/), [Refrigeration and HVAC](/fe_equations_ref_hvac/) |
 | 12 | Heat Transfer | 7–11 | [Heat Transfer](/fe_heat_transfer/) |
-| 13 | Measurements, Instrumentation, and Controls | 5–8 | [Practice Questions](/mechanical_fe_questions/) (Q11–12) |
+| 13 | Measurements, Instrumentation, and Controls | 5–8 | [Measurements and Controls](/fe_controls/), [Practice Questions](/mechanical_fe_questions/) (Q11–12) |
 | 14 | Mechanical Design and Analysis | 10–15 | [Handbook Notes](/fe_handbook/), [Practice Questions](/mechanical_fe_questions/) |
 
 A quick summary of what each area covers:
@@ -148,8 +148,8 @@ Goal: know where the design equations are in the handbook, and how to use them.
 | Page | Knowledge areas |
 |---|---|
 | [FE Handbook Notes](/fe_handbook/): a map of the handbook plus design equations | 14 |
-| Material Properties and Processing (planned) | 9 |
-| Measurements, Instrumentation and Controls (planned) | 13 |
+| [Material Properties and Processing](/fe_materials/) | 9 |
+| [Measurements, Instrumentation and Controls](/fe_controls/) | 13 |
 
 ### Phase 4: Quick points
 
@@ -175,8 +175,6 @@ Goal: work under exam conditions, about 3 minutes a question.
 
 ## Still to write
 
-- A Material Properties and Processing page (area 9).
-- A Measurements, Instrumentation and Controls page (area 13).
 - More practice problems, aiming for at least five per knowledge area.
 
 ## Ethics

@@ -28,7 +28,9 @@ The mechanical-specific FE.
   [Fluid Mechanics](/fe_fluids/),
   [Heat Transfer](/fe_heat_transfer/),
   [Thermal Stress, Pressure Vessels and Torsion](/fe_thermal_stress_vessels/),
-  [Refrigeration and HVAC](/fe_equations_ref_hvac/)
+  [Refrigeration and HVAC](/fe_equations_ref_hvac/),
+  [Materials](/fe_materials/),
+  [Measurements and Controls](/fe_controls/)
 
 ---
 

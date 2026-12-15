@@ -29,6 +29,8 @@ names while studying. Then searching on exam day turns up the right page on the 
 | Thermodynamics | steam and refrigerant tables, P–h diagrams, psychrometric chart | [Thermodynamics](/fe_thermo/) |
 | Fluid mechanics | Moody diagram, compressible-flow tables, pump laws | [Fluid Mechanics](/fe_fluids/) |
 | Heat transfer | correlations, fin and transient charts, heat exchanger effectiveness | [Heat Transfer](/fe_heat_transfer/) |
+| Materials | property tables, phase diagram and heat-treatment basics, corrosion | [Materials](/fe_materials/) |
+| Instrumentation and controls | sensors, bridges, sampling, Laplace transforms and block diagrams | [Measurements and Controls](/fe_controls/) |
 | Mechanical engineering | springs, bearings, gears, fatigue, HVAC, cycles | below |
 
 ## Mechanical Engineering
