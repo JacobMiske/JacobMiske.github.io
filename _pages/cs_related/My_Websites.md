@@ -38,6 +38,17 @@ Hosted: Route 53 (AWS)
 
 Service(s): Amplify (AWS App Client), Lambda Functions, React (JS Framework)
 
+#### Transformative Robotics Lab
+The site for my PhD lab at Northeastern University, led by Prof. Jeffrey Lipton. It covers the lab's people,
+papers and projects on shape-changing robots and 3D printed materials.
+
+<a href="https://transformativerobotlab.com/">transformativerobotlab.com</a>
+
+#### InLoop Foam
+The company site for InLoop Foam, Inc., where I'm CTO. We make custom metal foam components.
+
+<a href="https://foaminloops.com/">foaminloops.com</a>
+
 #### Terrascope Mission 2020
 I contributed some sections of info for this site produced in 2016.
 
