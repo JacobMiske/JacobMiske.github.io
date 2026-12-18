@@ -18,8 +18,27 @@
 		} catch (e) {}
 	</script>
 
+	{% capture page_desc %}{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | normalize_whitespace | truncate: 200 }}{% else %}{{ site.description | strip }}{% endif %}{% endcapture %}
+	{% capture canonical %}{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}{% endcapture %}
+
+	<!-- Link previews (LinkedIn, Slack, iMessage, X) -->
+	<meta property="og:site_name" content="{{ site.title }}">
+	<meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title }}{% endif %}">
+	<meta property="og:description" content="{{ page_desc | strip | escape }}">
+	<meta property="og:url" content="{{ canonical }}">
+	<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+	<meta property="og:image" content="{{ '/headshot.jpg' | prepend: site.url }}">
+	<meta property="og:image:alt" content="Headshot of Jacob Miske">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:site" content="@{{ site.twitter_username }}">
+
+	<link rel="icon" href="/favicon.ico" sizes="any">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+	<link rel="alternate" type="application/rss+xml" title="{{ site.title }} posts" href="{{ '/feed.xml' | prepend: site.url }}">
+
 	<link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
-	<link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+	<link rel="canonical" href="{{ canonical }}">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">

@@ -391,3 +391,30 @@ article button:not(.theme-toggle) {
         flex-direction: column;
     }
 }
+
+/* ==========================================================================
+   Print (the Experience page doubles as a resume)
+   ========================================================================== */
+.muted { color: var(--muted); font-size: .9em; }
+.print-only { display: none; }
+@media print {
+    :root, :root[data-theme="dark"] {
+        color-scheme: light;
+        --bg: #fff; --surface: #fff; --surface-2: #fff;
+        --text: #000; --muted: #333; --border: #ccc;
+        --accent: #000; --link: #000;
+    }
+    aside, footer, .no-print, .theme-toggle { display: none !important; }
+    .print-only { display: block; }
+    html { font-size: 9.5pt; }
+    body, main, article { margin: 0; padding: 0; background: #fff; max-width: none; }
+    header { padding: 0 0 .2em; background: none !important; border: 0; }
+    header h1 { font-size: 1.8rem; margin: 0; }
+    a { color: #000; text-decoration: none; }
+    article h2 { margin: .7em 0 .2em; font-size: 1.35em; }
+    article h3 { margin: .55em 0 0; font-size: 1.05em; break-after: avoid; }
+    article p, article ul { margin: .15em 0 .35em; line-height: 1.35; }
+    article h3 + p em { font-size: .95em; }
+    p, li { orphans: 3; widows: 3; }
+    @page { margin: 1.5cm; }
+}
