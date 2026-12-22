@@ -24,4 +24,4 @@ The best way to reach me is email: [jacobmiske@gmail.com](mailto:jacobmiske@gmai
 - [GitHub](https://github.com/JacobMiske): code from my projects and research
 - [jacobmiske.com](https://www.jacobmiske.com): my personal blog
 
-My resume is the [Experience](/experience/) page, which you can print or save as a PDF.
+My CV is [here (PDF)](/assets/Jacob_Miske_CV.pdf), and the [Experience](/experience/) page has a shorter summary.

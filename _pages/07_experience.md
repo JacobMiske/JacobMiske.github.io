@@ -9,13 +9,8 @@ I'm a mechanical engineer working where robotics, 3D printing and materials meet
 shape-changing robots and printed foams for my PhD at Northeastern, plus building a foam company.
 Before that I spent seven years running a research reactor at MIT.
 
-This page is my resume. Publications are on the [Research & Projects](/research/) page.
-
-<p class="no-print"><button type="button" onclick="window.print()">Save as PDF / Print</button>
-<span class="muted">Prints without the site menu. Choose "Save as PDF" in the print dialog for a file.</span></p>
-
-<p class="print-only">Jacob Miske · Boston, MA · jacobmiske@gmail.com · jacobmiske.github.io ·
-linkedin.com/in/jacob-miske-904167127</p>
+My full CV is here: **[Jacob Miske CV (PDF)](/assets/Jacob_Miske_CV.pdf)**. This page is a shorter summary of my work
+history, and publications are on the [Research & Projects](/research/) page.
 
 ## Work
 
