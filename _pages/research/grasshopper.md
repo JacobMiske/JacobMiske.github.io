@@ -14,6 +14,11 @@ Simulation Tool" · S.B. thesis, MIT Nuclear Science and Engineering · May 2020
 <a href="https://dspace.mit.edu/handle/1721.1/127307">DSpace@MIT</a>
 </p>
 
+<figure>
+  <img src="/assets/projects/grasshopper-gui.png" alt="Particle tracks from a Grasshopper simulation in the Geant4 viewer" loading="lazy">
+  <figcaption>Particle tracks from a Grasshopper simulation, shown in the Geant4 viewer. From the <a href="https://grasshopper.readthedocs.io/en/latest/">Grasshopper documentation</a>.</figcaption>
+</figure>
+
 ## What Grasshopper is
 
 [Geant4](https://geant4.web.cern.ch/) is CERN's toolkit for simulating how particles travel through matter. It's

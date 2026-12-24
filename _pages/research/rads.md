@@ -12,6 +12,11 @@ Transformative Robotics Lab, Northeastern University ·
 <a href="https://github.com/TransformativeRoboticsLab/Auxetic-Backlash-Model">code and data</a>
 </p>
 
+<figure>
+  <img src="/assets/projects/rads-prototype.jpg" alt="The RADs prototype: an auxetic lattice driven by six servos" loading="lazy">
+  <figcaption>The RADs prototype with six servos: the lattice without its frame (top left), mounted on the frame (top right), and the six regions of expansion and contraction across the surface (bottom). Figure 7 from Miske et al., <a href="https://arxiv.org/abs/2512.00072">arXiv:2512.00072</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</figcaption>
+</figure>
+
 ## The idea
 
 Most robotic surfaces push and pull on objects using ordinary materials, which get thinner when stretched (a positive

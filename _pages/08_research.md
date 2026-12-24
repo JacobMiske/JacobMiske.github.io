@@ -70,6 +70,17 @@ Foam with stiffness you can program, made on an ordinary desktop 3D printer. Thi
 - **Li-6 neutron detector (22.033):** a [low-cost neutron detector](http://web.mit.edu/nse/news/2019/nse-design-challenge.html)
   for agricultural moisture sensing, built by a team of four and presented in Singapore.
 
+<div class="gallery">
+  <figure>
+    <img src="/assets/projects/cryocooler.png" alt="CAD model of the variable-temperature cryocooler" loading="lazy">
+    <figcaption>Cryocooler design (2.013)</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/li6-detector.jpg" alt="Jacob Miske standing next to the Li-6 neutron detector prototype" loading="lazy">
+    <figcaption>With the Li-6 neutron detector (22.033)</figcaption>
+  </figure>
+</div>
+
 ## Personal builds
 
 - **Single-source laser projector:** galvo-scanned laser projection of video
@@ -79,5 +90,32 @@ Foam with stiffness you can program, made on an ordinary desktop 3D printer. Thi
 - **Hydrogen torch:** an electrolysis cell with pH control and a flashback arrester
 - **Fuzz pedal**, **IoT reminder buttons** (ESP8266), a **Raspberry Pi fish feeder**, and the
   [LED curtain](https://github.com/itf/led-curtain-2) on my MIT living hall
+
+<div class="gallery">
+  <figure>
+    <img src="/assets/projects/laser-projector.jpg" alt="Galvo laser projector build on a workbench" loading="lazy">
+    <figcaption>Laser projector</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/ebike.jpg" alt="Blue bicycle converted with a front hub motor" loading="lazy">
+    <figcaption>E-bike conversion</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/fuzz-pedal.jpg" alt="Hand-labeled fuzz guitar pedal enclosure" loading="lazy">
+    <figcaption>Fuzz pedal</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/hydrogen-torch.jpg" alt="Brass fittings of the hydrogen torch" loading="lazy">
+    <figcaption>Hydrogen torch</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/led-curtain.jpg" alt="LED curtain glowing on a dorm hall wall" loading="lazy">
+    <figcaption>LED curtain</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/projects/fish-feeder.jpg" alt="Raspberry Pi fish feeder mounted on an aquarium" loading="lazy">
+    <figcaption>Fish feeder</figcaption>
+  </figure>
+</div>
 
 More write-ups are on the [portfolio page](https://www.jacobmiske.com/p/blog-page.html) of my blog.

@@ -12,6 +12,11 @@ Distributed Robotics Lab, MIT CSAIL ·
 <a href="https://merge-lab.github.io/Auxbot_v1_IROS.pdf">PDF</a>
 </p>
 
+<figure>
+  <img src="/assets/projects/auxetic-sphere.jpg" alt="The motorized auxetic sphere next to a pair of calipers" loading="lazy">
+  <figcaption>The motorized auxetic sphere, with calipers for scale. Photo: Jacob Miske.</figcaption>
+</figure>
+
 ## The problem
 
 Robots that grow or shrink in volume usually do it with fluids (inflating a bladder) or heat. Both make actuators

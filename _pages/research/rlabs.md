@@ -11,6 +11,11 @@ Northeastern University and Oak Ridge National Laboratory ·
 <a href="https://utw10945.utweb.utexas.edu/sites/default/files/2024/30%20Reconfigurable%20Lattice%20of%20Auxetic%20Backlash%20Stru.pdf">full paper (PDF)</a>
 </p>
 
+<figure>
+  <img src="/assets/projects/rlabs-lattice.jpg" alt="RLABS unit cells and the shapes a printed lattice can take" loading="lazy">
+  <figcaption>RLABS unit cells (A), how the auxetic cells dilate across the lattice (B, C), and a printed lattice moving from a flat state into curved 3D states (D). Figure 1 from Miske, Stevens and Lipton, <a href="https://utw10945.utweb.utexas.edu/sites/default/files/2024/30%20Reconfigurable%20Lattice%20of%20Auxetic%20Backlash%20Stru.pdf">SFF 2024</a>.</figcaption>
+</figure>
+
 ## The idea
 
 Many shape-changing structures are built from one unit cell repeated across a grid. That repetition makes them stable,

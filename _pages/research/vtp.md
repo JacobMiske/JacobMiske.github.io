@@ -11,6 +11,11 @@ Transformative Robotics Lab, Northeastern University ·
 <a href="https://doi.org/10.1109/RoboSoft63089.2025.11020838">IEEE Xplore (DOI)</a>
 </p>
 
+<figure>
+  <img src="/assets/projects/vtp-foam.jpg" alt="Microscope images of conventional polyurethane foam and VTP foam" loading="lazy">
+  <figcaption>Conventional open-cell polyurethane foam (left) next to VTP foam (right), where a coiling thread of TPU builds up the structure. Figure 2 from Miske, Emery, Brown and Lipton, <a href="https://utw10945.utweb.utexas.edu/sites/default/files/2025/9%20Compression%2C%20Shear%2C%20and%20Flexural%20Durability%20of%20V.pdf">SFF 2025</a>, a follow-up study on the durability of VTP foams.</figcaption>
+</figure>
+
 ## The problem
 
 Soft robots use a lot of foam in their bodies and grippers, but usually off-the-shelf foam: one stiffness throughout,
