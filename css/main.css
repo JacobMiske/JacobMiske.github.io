@@ -179,6 +179,10 @@ aside nav ul li a:hover {
     border-bottom-color: var(--accent);
     text-decoration: none;
 }
+aside nav ul li a[aria-current="page"] {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
 .theme-toggle {
     flex-shrink: 0;
     width: 36px;

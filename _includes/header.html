@@ -1,18 +1,17 @@
 <aside>
 	<div class="container">
 		<nav aria-label="Main">
+			{% assign u = page.url %}
+			{% assign notes_urls = "/notes/,/cs/,/physics_toc/,/fe_toc/,/gre_toc/" | split: "," %}
 			<ul>
-				<li><a href="/"> Homepage </a></li>
-				<li><a href="/about"> About </a></li>
-				<li><a href="/experience"> Experience </a></li>
-				<li><a href="/research"> Research </a></li>
-				<li><a href="/contact"> Contact </a></li>
-				<li><a href="/cs"> Code </a></li>
-				<li><a href="/physics_toc"> Physics </a></li>
-				<li><a href="/fe_toc"> FE </a></li>
-				<li><a href="/gre_toc"> GRE </a></li>
-				<li><a href="/wargames"> Wargames </a></li>
-				<li><a href="/blog">Posts</a></li>
+				<li><a href="/"{% if u == "/" %} aria-current="page"{% endif %}>Home</a></li>
+				<li><a href="/experience/"{% if u == "/experience/" %} aria-current="page"{% endif %}>Experience</a></li>
+				<li><a href="/research/"{% if u contains "/research/" %} aria-current="page"{% endif %}>Research</a></li>
+				<li><a href="/blog/"{% if u == "/blog/" or page.layout == "post" %} aria-current="page"{% endif %}>Posts</a></li>
+				<li><a href="/notes/"{% if notes_urls contains u %} aria-current="page"{% endif %}>Notes</a></li>
+				<li><a href="/wargames/"{% if u contains "/wargames/" %} aria-current="page"{% endif %}>Wargames</a></li>
+				<li><a href="/about/"{% if u == "/about/" %} aria-current="page"{% endif %}>About</a></li>
+				<li><a href="/contact/"{% if u == "/contact/" %} aria-current="page"{% endif %}>Contact</a></li>
 			</ul>
 		</nav>
 		<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
