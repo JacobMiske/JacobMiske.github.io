@@ -6,7 +6,7 @@
 			<ul>
 				<li><a href="/"{% if u == "/" %} aria-current="page"{% endif %}>Home</a></li>
 				<li><a href="/experience/"{% if u == "/experience/" %} aria-current="page"{% endif %}>Experience</a></li>
-				<li><a href="/research/"{% if u contains "/research/" %} aria-current="page"{% endif %}>Research</a></li>
+				<li><a href="/research/"{% if u contains "/research/" or u == "/builds/" %} aria-current="page"{% endif %}>Research</a></li>
 				<li><a href="/blog/"{% if u == "/blog/" or page.layout == "post" %} aria-current="page"{% endif %}>Posts</a></li>
 				<li><a href="/notes/"{% if notes_urls contains u %} aria-current="page"{% endif %}>Notes</a></li>
 				<li><a href="/wargames/"{% if u contains "/wargames/" %} aria-current="page"{% endif %}>Wargames</a></li>

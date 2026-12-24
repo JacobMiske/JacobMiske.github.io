@@ -404,6 +404,20 @@ article figcaption {
     line-height: 1.4;
 }
 
+/* Builds page: photo beside text */
+.build {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.2em;
+    align-items: start;
+}
+.build figure {
+    margin: .3em 0 0;
+}
+.build > div > p:first-child {
+    margin-top: 0;
+}
+
 /* Research pages */
 .paper-meta {
     color: var(--muted);
@@ -466,6 +480,12 @@ article figcaption {
     }
     .cards {
         grid-template-columns: 1fr;
+    }
+    .build {
+        grid-template-columns: 1fr;
+    }
+    .build figure {
+        max-width: 320px;
     }
 }
 

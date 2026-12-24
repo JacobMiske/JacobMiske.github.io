@@ -83,39 +83,35 @@ Foam with stiffness you can program, made on an ordinary desktop 3D printer. Thi
 
 ## Personal builds
 
-- **Single-source laser projector:** galvo-scanned laser projection of video
-  ([video](https://youtu.be/1TnCAUlPkPM))
-- **Electric bike and chain-drive scooter:** a 1 kW hub-motor e-bike conversion, and a scooter rebuilt with a new
-  motor controller, chain drive and battery management system
-- **Hydrogen torch:** an electrolysis cell with pH control and a flashback arrester
-- **Fuzz pedal**, **IoT reminder buttons** (ESP8266), a **Raspberry Pi fish feeder**, and the
-  [LED curtain](https://github.com/itf/led-curtain-2) on my MIT living hall
+Outside of research I build things: a scanned laser projector, ±10 kV power supplies with a PyQt5 interface, an
+e-bike conversion, a chain-drive scooter, a hydrogen torch, a guitar fuzz pedal and more. Each one is written up on
+the **[Builds](/builds/)** page.
 
 <div class="gallery">
   <figure>
     <img src="/assets/projects/laser-projector.jpg" alt="Galvo laser projector build on a workbench" loading="lazy">
-    <figcaption>Laser projector</figcaption>
+    <figcaption><a href="/builds/#scanned-laser-projector-scalp">Laser projector</a></figcaption>
   </figure>
   <figure>
     <img src="/assets/projects/ebike.jpg" alt="Blue bicycle converted with a front hub motor" loading="lazy">
-    <figcaption>E-bike conversion</figcaption>
+    <figcaption><a href="/builds/#e-bike-conversion-the-shogun">E-bike conversion</a></figcaption>
   </figure>
   <figure>
     <img src="/assets/projects/fuzz-pedal.jpg" alt="Hand-labeled fuzz guitar pedal enclosure" loading="lazy">
-    <figcaption>Fuzz pedal</figcaption>
+    <figcaption><a href="/builds/#fuzz-pedal">Fuzz pedal</a></figcaption>
   </figure>
   <figure>
     <img src="/assets/projects/hydrogen-torch.jpg" alt="Brass fittings of the hydrogen torch" loading="lazy">
-    <figcaption>Hydrogen torch</figcaption>
+    <figcaption><a href="/builds/#hydrogen-torch">Hydrogen torch</a></figcaption>
   </figure>
   <figure>
     <img src="/assets/projects/led-curtain.jpg" alt="LED curtain glowing on a dorm hall wall" loading="lazy">
-    <figcaption>LED curtain</figcaption>
+    <figcaption><a href="/builds/#led-curtain">LED curtain</a></figcaption>
   </figure>
   <figure>
     <img src="/assets/projects/fish-feeder.jpg" alt="Raspberry Pi fish feeder mounted on an aquarium" loading="lazy">
-    <figcaption>Fish feeder</figcaption>
+    <figcaption><a href="/builds/#fish-feeder">Fish feeder</a></figcaption>
   </figure>
 </div>
 
-More write-ups are on the [portfolio page](https://www.jacobmiske.com/p/blog-page.html) of my blog.
+See all of them on the [Builds](/builds/) page.
